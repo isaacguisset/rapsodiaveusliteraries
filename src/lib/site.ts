@@ -1,7 +1,49 @@
 import rawData from '../data/siteData.json';
 import type { PageData, SiteBundle } from '../types/site';
 
-export const siteData = rawData as unknown as SiteBundle;
+export function resolveAsset(url: string | null | undefined): string {
+  if (!url) return '';
+  if (
+    url.startsWith('http://') ||
+    url.startsWith('https://') ||
+    url.startsWith('data:')
+  ) {
+    return url;
+  }
+  const base = import.meta.env.BASE_URL || '/';
+  const cleanBase = base.endsWith('/') ? base : `${base}/`;
+  const cleanUrl = url.startsWith('/') ? url.slice(1) : url;
+  return `${cleanBase}${cleanUrl}`;
+}
+
+function hydrateSiteBundle(bundle: SiteBundle): SiteBundle {
+  const hydratedPages: Record<string, PageData> = {};
+  for (const [key, page] of Object.entries(bundle.pages)) {
+    hydratedPages[key] = {
+      ...page,
+      coverImage: page.coverImage ? resolveAsset(page.coverImage) : null,
+      sections: page.sections.map((sec) => ({
+        bgImages: sec.bgImages.map((bg) => resolveAsset(bg)),
+        items: sec.items.map((item) =>
+          item.type === 'image'
+            ? {
+                ...item,
+                src: resolveAsset(item.src),
+                fullSrc: resolveAsset(item.fullSrc),
+              }
+            : item
+        ),
+      })),
+    };
+  }
+  return {
+    ...bundle,
+    logoUrl: resolveAsset(bundle.logoUrl),
+    pages: hydratedPages,
+  };
+}
+
+export const siteData = hydrateSiteBundle(rawData as unknown as SiteBundle);
 
 export function normalizePath(pathname: string): string {
   if (!pathname || pathname === '/') return '/';

@@ -15,6 +15,7 @@ import {
   getPage,
   getRecursiveChildren,
   getSeasons,
+  resolveAsset,
   siteData,
 } from '../lib/site';
 import {
@@ -29,8 +30,9 @@ import { Lightbox } from '../components/Lightbox';
 export function HomePage() {
   const [posterLightbox, setPosterLightbox] = useState<number | null>(null);
 
-  const calaixPoster =
-    'https://fotos.rapsodiaveusliteraries.com/cartells/programaci%C3%B3%20calaix%20de%20poeta%202026-2027.jpg';
+  const calaixPoster = resolveAsset(
+    'media/programaci-calaix-de-poeta-2026-2027-474e4fed.jpg'
+  );
 
   const featuredRecitals = useMemo(() => {
     const t26 = getRecursiveChildren('/temporada-26-27/');

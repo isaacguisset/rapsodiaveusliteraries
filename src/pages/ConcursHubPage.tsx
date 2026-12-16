@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, FileText, Film, Image as ImageIcon } from 'lucide-react';
-import { getConcursEditions, getPage } from '../lib/site';
+import { getConcursEditions, getPage, resolveAsset } from '../lib/site';
 import {
   EditorialReveal,
   FadeRise,
@@ -28,7 +28,7 @@ export function ConcursHubPage() {
 
   const heroPhoto =
     hub?.coverImage ||
-    'https://fotos.rapsodiaveusliteraries.com/imatges/2%20-%20FOTO%20POESIA%20ER%C3%92TICA%20-%20FEBRER.jpeg';
+    resolveAsset('media/2---foto-poesia-er-tica---febrer-0df6ce16.jpeg');
 
   return (
     <PageShell className="mx-auto max-w-7xl px-4 pt-10 pb-8 sm:px-8 sm:pt-14">

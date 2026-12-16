@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import type { FormEvent } from 'react';
 import { Check, Expand, Mail, MapPin, Send } from 'lucide-react';
-import { siteData } from '../lib/site';
+import { resolveAsset, siteData } from '../lib/site';
 import {
   EditorialReveal,
   FadeRise,
@@ -11,8 +11,7 @@ import {
 import { Lightbox } from '../components/Lightbox';
 
 export function AboutPage() {
-  const collageUrl =
-    'https://fotos.rapsodiaveusliteraries.com/imatges/collagequisomredm.png';
+  const collageUrl = resolveAsset('media/collagequisomredm-f1253c8b.png');
 
   const [lightboxOpen, setLightboxOpen] = useState<number | null>(null);
   const [name, setName] = useState('');

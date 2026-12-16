@@ -1,6 +1,6 @@
 {
   "siteName": "Rapsòdia · Veus Literàries",
-  "logoUrl": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000000-dfe2bdfe2f/logo%20RVL.jpg?ph=fa6831c53a",
+  "logoUrl": "media/logo-rvl-11a3e30a.jpg",
   "address": "C/ Hondures 18, 2n 1r · 17800 Olot (La Garrotxa)",
   "email": "rapsodiaveusliteraries@gmail.com",
   "founded": 2004,
@@ -493,7 +493,7 @@
           "path": "/"
         }
       ],
-      "coverImage": "https://fotos.rapsodiaveusliteraries.com/cartells/programaci%C3%B3%20calaix%20de%20poeta%202026-2027.jpg",
+      "coverImage": "media/programaci-calaix-de-poeta-2026-2027-474e4fed.jpg",
       "excerpt": "Rapsòdia Veus Literàries neix el 2005 amb la voluntat d'aglutinar els rapsodes de la nostra comarca per donar a conèixer autors de totes les disciplines literàries.",
       "imageCount": 1,
       "videoCount": 0,
@@ -531,8 +531,8 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/cartells/programaci%C3%B3%20calaix%20de%20poeta%202026-2027.jpg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/cartells/programaci%C3%B3%20calaix%20de%20poeta%202026-2027.jpg",
+              "src": "media/programaci-calaix-de-poeta-2026-2027-474e4fed.jpg",
+              "fullSrc": "media/programaci-calaix-de-poeta-2026-2027-474e4fed.jpg",
               "alt": "",
               "linkHref": null
             }
@@ -557,7 +557,7 @@
           "path": "/sobre-mi/"
         }
       ],
-      "coverImage": "https://fotos.rapsodiaveusliteraries.com/imatges/collagequisomredm.png",
+      "coverImage": "media/collagequisomredm-f1253c8b.png",
       "excerpt": "Rapsòdia Veus Literàries neix el 2005 amb la voluntat d'aglutinar els rapsodes de la nostra comarca per donar a conèixer autors de totes les disciplines literàries.",
       "imageCount": 1,
       "videoCount": 0,
@@ -568,8 +568,8 @@
           "items": [
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/imatges/collagequisomredm.png",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/imatges/collagequisomredm.png",
+              "src": "media/collagequisomredm-f1253c8b.png",
+              "fullSrc": "media/collagequisomredm-f1253c8b.png",
               "alt": "",
               "linkHref": null
             },
@@ -777,7 +777,7 @@
           "path": "/poema-de-nadal-2019/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000086-7fb1a7fb1c/poema.png?ph=fa6831c53a",
+      "coverImage": "media/poema-f6ad789b.png",
       "excerpt": "21 de desembre de 2021. Teratre Pere Serrat dels Catòlics d'Olot",
       "imageCount": 6,
       "videoCount": 1,
@@ -809,43 +809,43 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000086-7fb1a7fb1c/poema.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000086-7fb1a7fb1c/poema.png?ph=fa6831c53a",
+              "src": "media/poema-f6ad789b.png",
+              "fullSrc": "media/poema-f6ad789b.png",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000094-6a3dc6a3df/llibret%20nadal%20als%20cat%C3%B2lics%20-%20novembre%202019%20v2%20%282%29_page-0001.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000094-6a3dc6a3df/llibret%20nadal%20als%20cat%C3%B2lics%20-%20novembre%202019%20v2%20%282%29_page-0001.jpeg?ph=fa6831c53a",
+              "src": "media/llibret-nadal-als-cat-lics---novembre-20-b92ab8f3.jpeg",
+              "fullSrc": "media/llibret-nadal-als-cat-lics---novembre-20-b92ab8f3.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000096-afd72afd74/llibret%20nadal%20als%20cat%C3%B2lics%20-%20novembre%202019%20v2%20%282%29_page-0013.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000096-afd72afd74/llibret%20nadal%20als%20cat%C3%B2lics%20-%20novembre%202019%20v2%20%282%29_page-0013.jpeg?ph=fa6831c53a",
+              "src": "media/llibret-nadal-als-cat-lics---novembre-20-17bfe782.jpeg",
+              "fullSrc": "media/llibret-nadal-als-cat-lics---novembre-20-17bfe782.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000088-7567e75680/llibret%20nadal%20als%20cat%C3%B2lics%20-%20novembre%202019%20v2%20%282%29_page-0010.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000088-7567e75680/llibret%20nadal%20als%20cat%C3%B2lics%20-%20novembre%202019%20v2%20%282%29_page-0010.jpeg?ph=fa6831c53a",
+              "src": "media/llibret-nadal-als-cat-lics---novembre-20-078b6e4d.jpeg",
+              "fullSrc": "media/llibret-nadal-als-cat-lics---novembre-20-078b6e4d.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000090-3b6393b63b/llibret%20nadal%20als%20cat%C3%B2lics%20-%20novembre%202019%20v2%20%282%29_page-0011.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000090-3b6393b63b/llibret%20nadal%20als%20cat%C3%B2lics%20-%20novembre%202019%20v2%20%282%29_page-0011.jpeg?ph=fa6831c53a",
+              "src": "media/llibret-nadal-als-cat-lics---novembre-20-7c1e89b2.jpeg",
+              "fullSrc": "media/llibret-nadal-als-cat-lics---novembre-20-7c1e89b2.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000092-74c9f74ca2/llibret%20nadal%20als%20cat%C3%B2lics%20-%20novembre%202019%20v2%20%282%29_page-0012.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000092-74c9f74ca2/llibret%20nadal%20als%20cat%C3%B2lics%20-%20novembre%202019%20v2%20%282%29_page-0012.jpeg?ph=fa6831c53a",
+              "src": "media/llibret-nadal-als-cat-lics---novembre-20-676a7e0a.jpeg",
+              "fullSrc": "media/llibret-nadal-als-cat-lics---novembre-20-676a7e0a.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -878,7 +878,7 @@
           "path": "/25-anys-dantologia-poetica/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000160-77a4b77a4e/llibrerapsodiapoesia.jpeg?ph=fa6831c53a",
+      "coverImage": "media/llibrerapsodiapoesia-47c48e33.jpeg",
       "excerpt": "4 de setembre de 2020. Arxiu comarcal de la Garrotxa. Olot",
       "imageCount": 3,
       "videoCount": 0,
@@ -904,22 +904,22 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000160-77a4b77a4e/llibrerapsodiapoesia.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000160-77a4b77a4e/llibrerapsodiapoesia.jpeg?ph=fa6831c53a",
+              "src": "media/llibrerapsodiapoesia-47c48e33.jpeg",
+              "fullSrc": "media/llibrerapsodiapoesia-47c48e33.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000156-99c0899c0a/presentaciollibre25%20diari.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000156-99c0899c0a/presentaciollibre25%20diari.jpeg?ph=fa6831c53a",
+              "src": "media/presentaciollibre25-diari-cbefae2f.jpeg",
+              "fullSrc": "media/presentaciollibre25-diari-cbefae2f.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000158-4b8ea4b901/noticia%2025%20banys.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000158-4b8ea4b901/noticia%2025%20banys.jpeg?ph=fa6831c53a",
+              "src": "media/noticia-25-banys-b81b19cf.jpeg",
+              "fullSrc": "media/noticia-25-banys-b81b19cf.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -952,7 +952,7 @@
           "path": "/mirall-ustori/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000054-901f4901f6/mirallustori.jpeg?ph=fa6831c53a",
+      "coverImage": "media/mirallustori-89b67e4a.jpeg",
       "excerpt": "19 de setembre de 2020. Teatre Pere Serrat. Centre Culturals Els Catòlics d'Olot.",
       "imageCount": 4,
       "videoCount": 2,
@@ -978,29 +978,29 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000054-901f4901f6/mirallustori.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000054-901f4901f6/mirallustori.jpeg?ph=fa6831c53a",
+              "src": "media/mirallustori-89b67e4a.jpeg",
+              "fullSrc": "media/mirallustori-89b67e4a.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000048-6dead6deb0/Captura%20de%20pantalla%20de%202023-04-26%2013-01-24.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000048-6dead6deb0/Captura%20de%20pantalla%20de%202023-04-26%2013-01-24.png?ph=fa6831c53a",
+              "src": "media/captura-de-pantalla-de-2023-04-26-13-01--94e90789.png",
+              "fullSrc": "media/captura-de-pantalla-de-2023-04-26-13-01--94e90789.png",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000052-b949bb949e/mirall-ustori-e1600598383703.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000052-b949bb949e/mirall-ustori-e1600598383703.jpeg?ph=fa6831c53a",
+              "src": "media/mirall-ustori-e1600598383703-f4c808c4.jpeg",
+              "fullSrc": "media/mirall-ustori-e1600598383703-f4c808c4.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000050-20e6420e68/presentaciomirallustori.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000050-20e6420e68/presentaciomirallustori.jpeg?ph=fa6831c53a",
+              "src": "media/presentaciomirallustori-d7375155.jpeg",
+              "fullSrc": "media/presentaciomirallustori-d7375155.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -1045,7 +1045,7 @@
           "path": "/iv-recital-de-poesia-dolot/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000142-7f2f37f2f5/recital%20poesiaolot-4.jpeg?ph=fa6831c53a",
+      "coverImage": "media/recital-poesiaolot-4-bd8396c6.jpeg",
       "excerpt": "3 d'octubre de 2020. Passeig de Blay. Olot.",
       "imageCount": 1,
       "videoCount": 0,
@@ -1066,8 +1066,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000142-7f2f37f2f5/recital%20poesiaolot-4.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000142-7f2f37f2f5/recital%20poesiaolot-4.jpeg?ph=fa6831c53a",
+              "src": "media/recital-poesiaolot-4-bd8396c6.jpeg",
+              "fullSrc": "media/recital-poesiaolot-4-bd8396c6.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -1100,7 +1100,7 @@
           "path": "/contes-de-nadal/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000208-d20dad20dd/cartellcontesNadal.jpeg?ph=fa6831c53a",
+      "coverImage": "media/cartellcontesnadal-da7e58f7.jpeg",
       "excerpt": "13/12/2020. Teatre Pere Serrat dels Catòlics d'Olot",
       "imageCount": 2,
       "videoCount": 11,
@@ -1121,8 +1121,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000208-d20dad20dd/cartellcontesNadal.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000208-d20dad20dd/cartellcontesNadal.jpeg?ph=fa6831c53a",
+              "src": "media/cartellcontesnadal-da7e58f7.jpeg",
+              "fullSrc": "media/cartellcontesnadal-da7e58f7.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -1134,8 +1134,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000212-8a55a8a55e/WhatsApp%20Image%202020-12-13%20at%2019.49.38.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000212-8a55a8a55e/WhatsApp%20Image%202020-12-13%20at%2019.49.38.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2020-12-13-at-19-49-38-77bf15f3.jpeg",
+              "fullSrc": "media/whatsapp-image-2020-12-13-at-19-49-38-77bf15f3.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -1229,7 +1229,7 @@
           "path": "/que-fem/"
         }
       ],
-      "coverImage": "https://duyn491kcolsw.cloudfront.net/files/1q/1qw/1qw9jg.jpg?ph=fa6831c53a",
+      "coverImage": "media/1qw9jg-4a1796b9.jpg",
       "excerpt": "",
       "imageCount": 0,
       "videoCount": 0,
@@ -1237,7 +1237,7 @@
       "sections": [
         {
           "bgImages": [
-            "https://duyn491kcolsw.cloudfront.net/files/1q/1qw/1qw9jg.jpg?ph=fa6831c53a"
+            "media/1qw9jg-4a1796b9.jpg"
           ],
           "items": [
             {
@@ -1333,7 +1333,7 @@
           "path": "/concurs-de-poesia-erotica/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000268-a50daa50de/20220308_140218.jpeg?ph=fa6831c53a",
+      "coverImage": "media/20220308_140218-6ad21f1e.jpeg",
       "excerpt": "",
       "imageCount": 0,
       "videoCount": 0,
@@ -1341,7 +1341,7 @@
       "sections": [
         {
           "bgImages": [
-            "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000268-a50daa50de/20220308_140218.jpeg?ph=fa6831c53a"
+            "media/20220308_140218-6ad21f1e.jpeg"
           ],
           "items": [
             {
@@ -1448,7 +1448,7 @@
           "path": "/poema-de-nadal-20142/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000008-d9027d902b/CARTELL%20DEL%20POEMA%20DE%20NADAL-2.jpeg?ph=fa6831c53a",
+      "coverImage": "media/cartell-del-poema-de-nadal-2-c771b091.jpeg",
       "excerpt": "",
       "imageCount": 6,
       "videoCount": 0,
@@ -1464,43 +1464,43 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000008-d9027d902b/CARTELL%20DEL%20POEMA%20DE%20NADAL-2.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000008-d9027d902b/CARTELL%20DEL%20POEMA%20DE%20NADAL-2.jpeg?ph=fa6831c53a",
+              "src": "media/cartell-del-poema-de-nadal-2-c771b091.jpeg",
+              "fullSrc": "media/cartell-del-poema-de-nadal-2-c771b091.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000014-2298422986/DSC00907.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000014-2298422986/DSC00907.jpeg?ph=fa6831c53a",
+              "src": "media/dsc00907-2f56c4a4.jpeg",
+              "fullSrc": "media/dsc00907-2f56c4a4.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000010-22ff822ffa/DSC00919.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000010-22ff822ffa/DSC00919.jpeg?ph=fa6831c53a",
+              "src": "media/dsc00919-18caf102.jpeg",
+              "fullSrc": "media/dsc00919-18caf102.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000016-3fcf43fcf6/DSC00910.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000016-3fcf43fcf6/DSC00910.jpeg?ph=fa6831c53a",
+              "src": "media/dsc00910-b174bd15.jpeg",
+              "fullSrc": "media/dsc00910-b174bd15.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000004-64c5e64c60/DSC00911.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000004-64c5e64c60/DSC00911.jpeg?ph=fa6831c53a",
+              "src": "media/dsc00911-3cbb7dd4.jpeg",
+              "fullSrc": "media/dsc00911-3cbb7dd4.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000006-d1849d184c/DSC00912.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000006-d1849d184c/DSC00912.jpeg?ph=fa6831c53a",
+              "src": "media/dsc00912-208d6967.jpeg",
+              "fullSrc": "media/dsc00912-208d6967.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -1533,7 +1533,7 @@
           "path": "/jesus-una-historia-polemica/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000238-3d4fe3d500/20210424_presentacio-llibre-lluis-busquets-jesus-una-historia-polemica-arxiu-comarcal-garrotxa-editorial-oliveras.mov.Imagen-fija001.jpeg?ph=fa6831c53a",
+      "coverImage": "media/20210424_presentacio-llibre-lluis-busque-3b120871.jpeg",
       "excerpt": "24 d'abril de 2021. Arxiu Comarcal d'Olot.",
       "imageCount": 3,
       "videoCount": 1,
@@ -1564,15 +1564,15 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000238-3d4fe3d500/20210424_presentacio-llibre-lluis-busquets-jesus-una-historia-polemica-arxiu-comarcal-garrotxa-editorial-oliveras.mov.Imagen-fija001.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000238-3d4fe3d500/20210424_presentacio-llibre-lluis-busquets-jesus-una-historia-polemica-arxiu-comarcal-garrotxa-editorial-oliveras.mov.Imagen-fija001.jpeg?ph=fa6831c53a",
+              "src": "media/20210424_presentacio-llibre-lluis-busque-3b120871.jpeg",
+              "fullSrc": "media/20210424_presentacio-llibre-lluis-busque-3b120871.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000242-cd424cd426/ra4%29.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000242-cd424cd426/ra4%29.jpeg?ph=fa6831c53a",
+              "src": "media/ra4-f46e3c78.jpeg",
+              "fullSrc": "media/ra4-f46e3c78.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -1584,8 +1584,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000240-17d8217d85/ra3.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000240-17d8217d85/ra3.jpeg?ph=fa6831c53a",
+              "src": "media/ra3-ceca6eab.jpeg",
+              "fullSrc": "media/ra3-ceca6eab.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -1618,7 +1618,7 @@
           "path": "/83e-recital-de-poesia/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000178-017570175a/r12.jpeg?ph=fa6831c53a",
+      "coverImage": "media/r12-b58fc391.jpeg",
       "excerpt": "1 de maig de 2021.. Arxiu Comarcal d'Olot.",
       "imageCount": 1,
       "videoCount": 0,
@@ -1639,8 +1639,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000178-017570175a/r12.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000178-017570175a/r12.jpeg?ph=fa6831c53a",
+              "src": "media/r12-b58fc391.jpeg",
+              "fullSrc": "media/r12-b58fc391.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -1678,7 +1678,7 @@
           "path": "/jampo-2021/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000140-883d5883d8/WhatsApp%20Image%202021-07-12%20at%2023.55.33.jpeg?ph=fa6831c53a",
+      "coverImage": "media/whatsapp-image-2021-07-12-at-23-55-33-b5104cd6.jpeg",
       "excerpt": "2 de juliol de 2021. Arts Fontanella. Olot",
       "imageCount": 1,
       "videoCount": 3,
@@ -1709,8 +1709,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000140-883d5883d8/WhatsApp%20Image%202021-07-12%20at%2023.55.33.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000140-883d5883d8/WhatsApp%20Image%202021-07-12%20at%2023.55.33.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2021-07-12-at-23-55-33-b5104cd6.jpeg",
+              "fullSrc": "media/whatsapp-image-2021-07-12-at-23-55-33-b5104cd6.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -1883,7 +1883,7 @@
           "path": "/donants-de-veu/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000244-c41e6c41e8/Donants-de-veu-400x400-sense-lema.jpeg?ph=fa6831c53a",
+      "coverImage": "media/donants-de-veu-400x400-sense-lema-8f1a7dd7.jpeg",
       "excerpt": "Juliol 2021. Àudios de les poesies del IV concurs de Poesia Eròtica d'Olot.",
       "imageCount": 2,
       "videoCount": 0,
@@ -1904,15 +1904,15 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000244-c41e6c41e8/Donants-de-veu-400x400-sense-lema.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000244-c41e6c41e8/Donants-de-veu-400x400-sense-lema.jpeg?ph=fa6831c53a",
+              "src": "media/donants-de-veu-400x400-sense-lema-8f1a7dd7.jpeg",
+              "fullSrc": "media/donants-de-veu-400x400-sense-lema-8f1a7dd7.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000246-6b7ef6b7f2/Cartell%20IV%20Concurs%20Poesia%20Er%C3%B2tica.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000246-6b7ef6b7f2/Cartell%20IV%20Concurs%20Poesia%20Er%C3%B2tica.png?ph=fa6831c53a",
+              "src": "media/cartell-iv-concurs-poesia-er-tica-678cd713.png",
+              "fullSrc": "media/cartell-iv-concurs-poesia-er-tica-678cd713.png",
               "alt": "",
               "linkHref": null
             },
@@ -1967,7 +1967,7 @@
           "path": "/hem-de-buidar-la-casa/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000022-21d8521d88/cartell%20Buidar_casa%20%282%29-0.jpeg?ph=fa6831c53a",
+      "coverImage": "media/cartell-buidar_casa-2--0-d3ef4e9e.jpeg",
       "excerpt": "Diumenge 17 d'octubre de 2021. Teatre Pere Serrat. Centre Cultural Els Catòlics d'Olot",
       "imageCount": 2,
       "videoCount": 1,
@@ -1998,8 +1998,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000022-21d8521d88/cartell%20Buidar_casa%20%282%29-0.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000022-21d8521d88/cartell%20Buidar_casa%20%282%29-0.jpeg?ph=fa6831c53a",
+              "src": "media/cartell-buidar_casa-2--0-d3ef4e9e.jpeg",
+              "fullSrc": "media/cartell-buidar_casa-2--0-d3ef4e9e.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -2016,8 +2016,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000024-5084550848/WhatsApp%20Image%202021-08-11%20at%2019.25.08.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000024-5084550848/WhatsApp%20Image%202021-08-11%20at%2019.25.08.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2021-08-11-at-19-25-08-46cacf6f.jpeg",
+              "fullSrc": "media/whatsapp-image-2021-08-11-at-19-25-08-46cacf6f.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -2050,7 +2050,7 @@
           "path": "/pinzellades-de-llibertat/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000098-3a0343a036/244942573_3031875153714004_2269136753437539051_n.jpeg?ph=fa6831c53a",
+      "coverImage": "media/244942573_3031875153714004_2269136753437-8ef7e222.jpeg",
       "excerpt": "9 d'octubre de 2021. Teatre Pere Serrat dels Catòlics d'Olot",
       "imageCount": 5,
       "videoCount": 0,
@@ -2076,36 +2076,36 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000098-3a0343a036/244942573_3031875153714004_2269136753437539051_n.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000098-3a0343a036/244942573_3031875153714004_2269136753437539051_n.jpeg?ph=fa6831c53a",
+              "src": "media/244942573_3031875153714004_2269136753437-8ef7e222.jpeg",
+              "fullSrc": "media/244942573_3031875153714004_2269136753437-8ef7e222.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000106-f2238f223a/WhatsApp%20Image%202021-10-17%20at%2013.26.36%20%281%29.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000106-f2238f223a/WhatsApp%20Image%202021-10-17%20at%2013.26.36%20%281%29.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2021-10-17-at-13-26-36-1-9fe2a502.jpeg",
+              "fullSrc": "media/whatsapp-image-2021-10-17-at-13-26-36-1-9fe2a502.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000102-6723e67241/WhatsApp%20Image%202021-10-17%20at%2013.26.36%20%282%29.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000102-6723e67241/WhatsApp%20Image%202021-10-17%20at%2013.26.36%20%282%29.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2021-10-17-at-13-26-36-2-f8c86b37.jpeg",
+              "fullSrc": "media/whatsapp-image-2021-10-17-at-13-26-36-2-f8c86b37.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000104-6e6a16e6a4/WhatsApp%20Image%202021-10-17%20at%2013.26.36%20%283%29.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000104-6e6a16e6a4/WhatsApp%20Image%202021-10-17%20at%2013.26.36%20%283%29.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2021-10-17-at-13-26-36-3-956b2000.jpeg",
+              "fullSrc": "media/whatsapp-image-2021-10-17-at-13-26-36-3-956b2000.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000100-998bc998bf/WhatsApp%20Image%202021-10-17%20at%2013.26.36.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000100-998bc998bf/WhatsApp%20Image%202021-10-17%20at%2013.26.36.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2021-10-17-at-13-26-36-cc8b7dc4.jpeg",
+              "fullSrc": "media/whatsapp-image-2021-10-17-at-13-26-36-cc8b7dc4.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -2210,7 +2210,7 @@
           "path": "/concentracions-dilluns/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000206-9a60f9a612/ra1.jpeg?ph=fa6831c53a",
+      "coverImage": "media/ra1-ff96293c.jpeg",
       "excerpt": "Rapsòdia Veus Literàries participa amb les seves poesies i lectures a les concentracions dels dilluns a Olot, per denunciar la injustícia i reclamant l'alliberament dels presos i preses polítiques i el retorn dels exiliats.",
       "imageCount": 3,
       "videoCount": 0,
@@ -2236,22 +2236,22 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000206-9a60f9a612/ra1.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000206-9a60f9a612/ra1.jpeg?ph=fa6831c53a",
+              "src": "media/ra1-ff96293c.jpeg",
+              "fullSrc": "media/ra1-ff96293c.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000202-d8d4cd8d50/WhatsApp%20Image%202021-04-28%20at%2014.08.38.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000202-d8d4cd8d50/WhatsApp%20Image%202021-04-28%20at%2014.08.38.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2021-04-28-at-14-08-38-4fea8725.jpeg",
+              "fullSrc": "media/whatsapp-image-2021-04-28-at-14-08-38-4fea8725.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000200-9cf309cf32/ra2.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000200-9cf309cf32/ra2.jpeg?ph=fa6831c53a",
+              "src": "media/ra2-1586ce8b.jpeg",
+              "fullSrc": "media/ra2-1586ce8b.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -2280,7 +2280,7 @@
           "path": "/i-concurs-de-poesia-erotica-dolot/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000262-af5ecaf5ef/20180619_151334.jpeg?ph=fa6831c53a",
+      "coverImage": "media/20180619_151334-8d2f8199.jpeg",
       "excerpt": "El perquè d'un concurs de poesia eròtica?",
       "imageCount": 2,
       "videoCount": 0,
@@ -2331,15 +2331,15 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000262-af5ecaf5ef/20180619_151334.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000262-af5ecaf5ef/20180619_151334.jpeg?ph=fa6831c53a",
+              "src": "media/20180619_151334-8d2f8199.jpeg",
+              "fullSrc": "media/20180619_151334-8d2f8199.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000570-afcdbafcdd/3%20-%20finalistes%20poesia%20er%C3%B2tica%20olot-7.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000570-afcdbafcdd/3%20-%20finalistes%20poesia%20er%C3%B2tica%20olot-7.jpeg?ph=fa6831c53a",
+              "src": "media/3---finalistes-poesia-er-tica-olot-7-7e965911.jpeg",
+              "fullSrc": "media/3---finalistes-poesia-er-tica-olot-7-7e965911.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -2368,7 +2368,7 @@
           "path": "/copia-de-i-concurs-de-poesia-erotica-dolot/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000270-289d1289d4/llibre.jpeg?ph=fa6831c53a",
+      "coverImage": "media/llibre-bfcd2365.jpeg",
       "excerpt": "No puc més que felicitar a la Carrie i el Santi, a \"Rapsòdia de Veus Literàries\", a l'Ajuntament d'Olot i a tota la gent que va participar en el lliurament de premis d'aquest 2n Concurs de Poesia Eròtica D'Olot 2019. Quan es munta una cerim",
       "imageCount": 5,
       "videoCount": 0,
@@ -2384,8 +2384,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000270-289d1289d4/llibre.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000270-289d1289d4/llibre.jpeg?ph=fa6831c53a",
+              "src": "media/llibre-bfcd2365.jpeg",
+              "fullSrc": "media/llibre-bfcd2365.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -2406,29 +2406,29 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000276-203e3203e5/tots.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000276-203e3203e5/tots.jpeg?ph=fa6831c53a",
+              "src": "media/tots-9e958134.jpeg",
+              "fullSrc": "media/tots-9e958134.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000278-c006fc0071/P1020257.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000278-c006fc0071/P1020257.jpeg?ph=fa6831c53a",
+              "src": "media/p1020257-d32df922.jpeg",
+              "fullSrc": "media/p1020257-d32df922.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000272-eefb3eefb6/P1020253.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000272-eefb3eefb6/P1020253.jpeg?ph=fa6831c53a",
+              "src": "media/p1020253-e041527c.jpeg",
+              "fullSrc": "media/p1020253-e041527c.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000274-d77bbd77be/jo.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000274-d77bbd77be/jo.jpeg?ph=fa6831c53a",
+              "src": "media/jo-710a2c3b.jpeg",
+              "fullSrc": "media/jo-710a2c3b.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -2457,7 +2457,7 @@
           "path": "/copia-de-ii-concurs-de-poesia-erotica-dolot/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000266-8000f80012/3r2.png?ph=fa6831c53a",
+      "coverImage": "media/3r2-679aee43.png",
       "excerpt": "",
       "imageCount": 2,
       "videoCount": 0,
@@ -2473,15 +2473,15 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000266-8000f80012/3r2.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000266-8000f80012/3r2.png?ph=fa6831c53a",
+              "src": "media/3r2-679aee43.png",
+              "fullSrc": "media/3r2-679aee43.png",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000264-52a1352a17/3r1.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000264-52a1352a17/3r1.png?ph=fa6831c53a",
+              "src": "media/3r1-b636187c.png",
+              "fullSrc": "media/3r1-b636187c.png",
               "alt": "",
               "linkHref": null
             }
@@ -2510,7 +2510,7 @@
           "path": "/copia-de-iii-concurs-de-poesia-erotica-dolot/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000280-076f1076f5/20210614_102557.jpeg?ph=fa6831c53a",
+      "coverImage": "media/20210614_102557-774fb4d9.jpeg",
       "excerpt": "Lliurament premis IV concurs poesia eròtica d'Olot",
       "imageCount": 2,
       "videoCount": 11,
@@ -2531,8 +2531,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000280-076f1076f5/20210614_102557.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000280-076f1076f5/20210614_102557.jpeg?ph=fa6831c53a",
+              "src": "media/20210614_102557-774fb4d9.jpeg",
+              "fullSrc": "media/20210614_102557-774fb4d9.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -2629,8 +2629,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000348-404d7404db/20210613_195836.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000348-404d7404db/20210613_195836.jpeg?ph=fa6831c53a",
+              "src": "media/20210613_195836-5bf4391d.jpeg",
+              "fullSrc": "media/20210613_195836-5bf4391d.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -2659,7 +2659,7 @@
           "path": "/copia-de-iv-concurs-de-poesia-erotica-dolot/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000268-a50daa50de/20220308_140218.jpeg?ph=fa6831c53a",
+      "coverImage": "media/20220308_140218-6ad21f1e.jpeg",
       "excerpt": "",
       "imageCount": 1,
       "videoCount": 1,
@@ -2675,8 +2675,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000268-a50daa50de/20220308_140218.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000268-a50daa50de/20220308_140218.jpeg?ph=fa6831c53a",
+              "src": "media/20220308_140218-6ad21f1e.jpeg",
+              "fullSrc": "media/20220308_140218-6ad21f1e.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -2711,7 +2711,7 @@
           "path": "/copia-de-v-concurs-de-poesia-erotica-dolot/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000386-6111a6111e/Captura%20de%20pantalla%20de%202023-05-23%2021-50-24.png?ph=fa6831c53a",
+      "coverImage": "media/captura-de-pantalla-de-2023-05-23-21-50--493ec255.png",
       "excerpt": "",
       "imageCount": 5,
       "videoCount": 3,
@@ -2727,8 +2727,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000386-6111a6111e/Captura%20de%20pantalla%20de%202023-05-23%2021-50-24.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000386-6111a6111e/Captura%20de%20pantalla%20de%202023-05-23%2021-50-24.png?ph=fa6831c53a",
+              "src": "media/captura-de-pantalla-de-2023-05-23-21-50--493ec255.png",
+              "fullSrc": "media/captura-de-pantalla-de-2023-05-23-21-50--493ec255.png",
               "alt": "",
               "linkHref": null
             },
@@ -2740,8 +2740,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000382-8255082552/WhatsApp%20Image%202023-05-23%20at%2014.04.01.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000382-8255082552/WhatsApp%20Image%202023-05-23%20at%2014.04.01.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2023-05-23-at-14-04-01-b410b8b0.jpeg",
+              "fullSrc": "media/whatsapp-image-2023-05-23-at-14-04-01-b410b8b0.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -2763,8 +2763,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000384-851798517d/WhatsApp%20Image%202023-05-23%20at%2014.04.02.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000384-851798517d/WhatsApp%20Image%202023-05-23%20at%2014.04.02.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2023-05-23-at-14-04-02-c751219a.jpeg",
+              "fullSrc": "media/whatsapp-image-2023-05-23-at-14-04-02-c751219a.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -2776,15 +2776,15 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000390-e4374e4376/WhatsApp%20Image%202023-05-23%20at%2014.02.35.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000390-e4374e4376/WhatsApp%20Image%202023-05-23%20at%2014.02.35.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2023-05-23-at-14-02-35-9ef18506.jpeg",
+              "fullSrc": "media/whatsapp-image-2023-05-23-at-14-02-35-9ef18506.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000388-5d7395d73c/WhatsApp%20Image%202023-05-23%20at%2014.02.36.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000388-5d7395d73c/WhatsApp%20Image%202023-05-23%20at%2014.02.36.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2023-05-23-at-14-02-36-0539edc8.jpeg",
+              "fullSrc": "media/whatsapp-image-2023-05-23-at-14-02-36-0539edc8.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -3002,7 +3002,7 @@
           "path": "/ferrater/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000350-1f3411f343/Captura%20de%20pantalla%20de%202023-05-23%2013-19-43.png?ph=fa6831c53a",
+      "coverImage": "media/captura-de-pantalla-de-2023-05-23-13-19--34b9b131.png",
       "excerpt": "4 de maig de 2023. Teatre Pere Serrat dels Catòlics d'Olot.",
       "imageCount": 1,
       "videoCount": 1,
@@ -3023,8 +3023,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000350-1f3411f343/Captura%20de%20pantalla%20de%202023-05-23%2013-19-43.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000350-1f3411f343/Captura%20de%20pantalla%20de%202023-05-23%2013-19-43.png?ph=fa6831c53a",
+              "src": "media/captura-de-pantalla-de-2023-05-23-13-19--34b9b131.png",
+              "fullSrc": "media/captura-de-pantalla-de-2023-05-23-13-19--34b9b131.png",
               "alt": "",
               "linkHref": null
             },
@@ -3063,7 +3063,7 @@
           "path": "/jesus-una-historia-polemica2/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000364-cdb16cdb19/Cartell%20Jes%C3%BAs_page-0001.jpeg?ph=fa6831c53a",
+      "coverImage": "media/cartell-jes-s_page-0001-2b30ce6a.jpeg",
       "excerpt": "30 d'abril de 2023. Teatre Pere Serrat dels Catòlics d'Olot.",
       "imageCount": 3,
       "videoCount": 0,
@@ -3094,22 +3094,22 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000364-cdb16cdb19/Cartell%20Jes%C3%BAs_page-0001.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000364-cdb16cdb19/Cartell%20Jes%C3%BAs_page-0001.jpeg?ph=fa6831c53a",
+              "src": "media/cartell-jes-s_page-0001-2b30ce6a.jpeg",
+              "fullSrc": "media/cartell-jes-s_page-0001-2b30ce6a.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000366-684a8684ab/WhatsApp%20Image%202023-04-30%20at%2020.11.57.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000366-684a8684ab/WhatsApp%20Image%202023-04-30%20at%2020.11.57.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2023-04-30-at-20-11-57-a04ba2d6.jpeg",
+              "fullSrc": "media/whatsapp-image-2023-04-30-at-20-11-57-a04ba2d6.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000368-e1e25e1e27/WhatsApp%20Image%202023-05-23%20at%2021.32.32.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000368-e1e25e1e27/WhatsApp%20Image%202023-05-23%20at%2021.32.32.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2023-05-23-at-21-32-32-b88b94e6.jpeg",
+              "fullSrc": "media/whatsapp-image-2023-05-23-at-21-32-32-b88b94e6.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -3142,7 +3142,7 @@
           "path": "/palau-i-fabre/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000392-ad068ad06b/CARTELL-PALAU-I-FABRE.png?ph=fa6831c53a",
+      "coverImage": "media/cartell-palau-i-fabre-8f6daa4e.png",
       "excerpt": "Set passes per arribar a l'or. Set estadis per assolir la saviesa.",
       "imageCount": 2,
       "videoCount": 0,
@@ -3158,15 +3158,15 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000392-ad068ad06b/CARTELL-PALAU-I-FABRE.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000392-ad068ad06b/CARTELL-PALAU-I-FABRE.png?ph=fa6831c53a",
+              "src": "media/cartell-palau-i-fabre-8f6daa4e.png",
+              "fullSrc": "media/cartell-palau-i-fabre-8f6daa4e.png",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000398-c99b9c99bb/imatge-web1.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000398-c99b9c99bb/imatge-web1.jpeg?ph=fa6831c53a",
+              "src": "media/imatge-web1-095d814a.jpeg",
+              "fullSrc": "media/imatge-web1-095d814a.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -3259,7 +3259,7 @@
           "path": "/gioconda-belli/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000404-bbabcbbabe/IMG_20230807_153133_edit_142752601745404.jpeg?ph=fa6831c53a",
+      "coverImage": "media/img_20230807_153133_edit_142752601745404-b6f5b5cc.jpeg",
       "excerpt": "Dijous, 19 d'octubre, 20:00 h a la sala Pere Serrat del Centre Catòlic d'Olot",
       "imageCount": 1,
       "videoCount": 2,
@@ -3275,8 +3275,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000404-bbabcbbabe/IMG_20230807_153133_edit_142752601745404.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000404-bbabcbbabe/IMG_20230807_153133_edit_142752601745404.jpeg?ph=fa6831c53a",
+              "src": "media/img_20230807_153133_edit_142752601745404-b6f5b5cc.jpeg",
+              "fullSrc": "media/img_20230807_153133_edit_142752601745404-b6f5b5cc.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -3405,7 +3405,7 @@
           "path": "/dialectrica-xarnerat/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000461-ad50aad50c/WhatsApp%20Image%202025-11-22%20at%206.29.17%20PM.jpeg?ph=fa6831c53a",
+      "coverImage": "media/whatsapp-image-2025-11-22-at-6-29-17-pm-ce8d4bb7.jpeg",
       "excerpt": "Amb Laia Claver, Jordi Borrell i Elies Miralpeix",
       "imageCount": 1,
       "videoCount": 1,
@@ -3431,8 +3431,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000461-ad50aad50c/WhatsApp%20Image%202025-11-22%20at%206.29.17%20PM.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000461-ad50aad50c/WhatsApp%20Image%202025-11-22%20at%206.29.17%20PM.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2025-11-22-at-6-29-17-pm-ce8d4bb7.jpeg",
+              "fullSrc": "media/whatsapp-image-2025-11-22-at-6-29-17-pm-ce8d4bb7.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -3500,7 +3500,7 @@
           "path": "/copia-de-fernando-pessoa-robaiyat/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000418-ee1f2ee1f4/CARTELL-OCTUBRE-9.png?ph=fa6831c53a",
+      "coverImage": "media/cartell-octubre-9-1e9ebd4d.png",
       "excerpt": "17 d'octubre de 2025 al Teatre Pere Serrat dels Catòlics d'Olot.",
       "imageCount": 1,
       "videoCount": 0,
@@ -3526,8 +3526,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000418-ee1f2ee1f4/CARTELL-OCTUBRE-9.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000418-ee1f2ee1f4/CARTELL-OCTUBRE-9.png?ph=fa6831c53a",
+              "src": "media/cartell-octubre-9-1e9ebd4d.png",
+              "fullSrc": "media/cartell-octubre-9-1e9ebd4d.png",
               "alt": "",
               "linkHref": null
             },
@@ -3584,7 +3584,7 @@
           "path": "/quan-yu-ke-pinta-bambus/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000504-3bead3beaf/Cartell_Desembre.png?ph=fa6831c53a",
+      "coverImage": "media/cartell_desembre-0a34fe6d.png",
       "excerpt": "Divendres, 12 de desembre, a les 20:00 h",
       "imageCount": 1,
       "videoCount": 0,
@@ -3605,8 +3605,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000504-3bead3beaf/Cartell_Desembre.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000504-3bead3beaf/Cartell_Desembre.png?ph=fa6831c53a",
+              "src": "media/cartell_desembre-0a34fe6d.png",
+              "fullSrc": "media/cartell_desembre-0a34fe6d.png",
               "alt": "",
               "linkHref": null
             },
@@ -3659,7 +3659,7 @@
           "path": "/jordi-fornos/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000481-392a5392a8/DIVENDRES%20%281%29.png?ph=fa6831c53a",
+      "coverImage": "media/divendres-1-7aa4736e.png",
       "excerpt": "Divendres 20 de juny de 2025, 20 h, Els Catòlics",
       "imageCount": 1,
       "videoCount": 0,
@@ -3685,8 +3685,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000481-392a5392a8/DIVENDRES%20%281%29.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000481-392a5392a8/DIVENDRES%20%281%29.png?ph=fa6831c53a",
+              "src": "media/divendres-1-7aa4736e.png",
+              "fullSrc": "media/divendres-1-7aa4736e.png",
               "alt": "",
               "linkHref": null
             },
@@ -3748,7 +3748,7 @@
           "path": "/montserrat-llorens/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000489-0facf0fad0/GENER%20-%20CARTELL%20PER%20LA%20WEB.png?ph=fa6831c53a",
+      "coverImage": "media/gener---cartell-per-la-web-3b3febb9.png",
       "excerpt": "Divendres, 16 de Gener, a les 20:00 h",
       "imageCount": 1,
       "videoCount": 1,
@@ -3774,8 +3774,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000489-0facf0fad0/GENER%20-%20CARTELL%20PER%20LA%20WEB.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000489-0facf0fad0/GENER%20-%20CARTELL%20PER%20LA%20WEB.png?ph=fa6831c53a",
+              "src": "media/gener---cartell-per-la-web-3b3febb9.png",
+              "fullSrc": "media/gener---cartell-per-la-web-3b3febb9.png",
               "alt": "",
               "linkHref": null
             },
@@ -3878,7 +3878,7 @@
           "path": "/miquel-marti-i-pol/"
         }
       ],
-      "coverImage": "https://fotos.rapsodiaveusliteraries.com/cartells/MART%C3%8D%20I%20POL%20I%20EMMO.pdf-1.png",
+      "coverImage": "media/mart-i-pol-i-emmo-pdf-1-394d9ab5.png",
       "excerpt": "Caminar per la natura ens connecta amb l'essència del saber íntim.",
       "imageCount": 1,
       "videoCount": 1,
@@ -3899,8 +3899,8 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/cartells/MART%C3%8D%20I%20POL%20I%20EMMO.pdf-1.png",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/cartells/MART%C3%8D%20I%20POL%20I%20EMMO.pdf-1.png",
+              "src": "media/mart-i-pol-i-emmo-pdf-1-394d9ab5.png",
+              "fullSrc": "media/mart-i-pol-i-emmo-pdf-1-394d9ab5.png",
               "alt": "",
               "linkHref": null
             },
@@ -4001,7 +4001,7 @@
           "path": "/vii-concurs-de-poesia-erotica/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000524-025cd025ce/ChatGPT%20Image%2025%20ene%202026%2C%2020_23_02%20%281%29.png?ph=fa6831c53a",
+      "coverImage": "media/chatgpt-image-25-ene-2026-20_23_02-1-6c0f777a.png",
       "excerpt": "Diumenge 18 de Febrer de 2024 a les 18h",
       "imageCount": 1,
       "videoCount": 0,
@@ -4022,8 +4022,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000524-025cd025ce/ChatGPT%20Image%2025%20ene%202026%2C%2020_23_02%20%281%29.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000524-025cd025ce/ChatGPT%20Image%2025%20ene%202026%2C%2020_23_02%20%281%29.png?ph=fa6831c53a",
+              "src": "media/chatgpt-image-25-ene-2026-20_23_02-1-6c0f777a.png",
+              "fullSrc": "media/chatgpt-image-25-ene-2026-20_23_02-1-6c0f777a.png",
               "alt": "",
               "linkHref": null
             },
@@ -4072,7 +4072,7 @@
           "path": "/viii-concurs-de-poesia-erotica/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000532-5222f52231/WhatsApp%20Image%202026-01-25%20at%208.32.39%20PM.jpeg?ph=fa6831c53a",
+      "coverImage": "media/whatsapp-image-2026-01-25-at-8-32-39-pm-0a4c50c4.jpeg",
       "excerpt": "Lliurament de premis del VIII Concurs de Poesia Eròtica d'Olot.",
       "imageCount": 3,
       "videoCount": 0,
@@ -4093,8 +4093,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000532-5222f52231/WhatsApp%20Image%202026-01-25%20at%208.32.39%20PM.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000532-5222f52231/WhatsApp%20Image%202026-01-25%20at%208.32.39%20PM.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2026-01-25-at-8-32-39-pm-0a4c50c4.jpeg",
+              "fullSrc": "media/whatsapp-image-2026-01-25-at-8-32-39-pm-0a4c50c4.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -4110,15 +4110,15 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000544-02bb602bb7/FOTO%20-CONCURS%202025.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000544-02bb602bb7/FOTO%20-CONCURS%202025.jpeg?ph=fa6831c53a",
+              "src": "media/foto--concurs-2025-0642d515.jpeg",
+              "fullSrc": "media/foto--concurs-2025-0642d515.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000542-e249ae249c/WhatsApp%20Image%202026-01-25%20at%208.34.51%20PM.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000542-e249ae249c/WhatsApp%20Image%202026-01-25%20at%208.34.51%20PM.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2026-01-25-at-8-34-51-pm-8c37da8f.jpeg",
+              "fullSrc": "media/whatsapp-image-2026-01-25-at-8-34-51-pm-8c37da8f.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -4151,7 +4151,7 @@
           "path": "/copia-de-el-pes-i-la-pols/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000546-ef82cef82e/IMG-20250129-WA0006.jpeg?ph=fa6831c53a",
+      "coverImage": "media/img-20250129-wa0006-be6de60d.jpeg",
       "excerpt": "Què ens és territori? Què i qui hi ha sobre la nostra pell?",
       "imageCount": 1,
       "videoCount": 0,
@@ -4177,8 +4177,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000546-ef82cef82e/IMG-20250129-WA0006.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000546-ef82cef82e/IMG-20250129-WA0006.jpeg?ph=fa6831c53a",
+              "src": "media/img-20250129-wa0006-be6de60d.jpeg",
+              "fullSrc": "media/img-20250129-wa0006-be6de60d.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -4255,7 +4255,7 @@
           "path": "/calaix-de-poetes-2025-2026/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000556-1d7b71d7b8/Dise%C3%B1o%20sin%20t%C3%ADtulo.jpeg?ph=fa6831c53a",
+      "coverImage": "media/dise-o-sin-t-tulo-fea8ab49.jpeg",
       "excerpt": "Gràcies a tots els que hi heu asistit.",
       "imageCount": 1,
       "videoCount": 0,
@@ -4271,8 +4271,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000556-1d7b71d7b8/Dise%C3%B1o%20sin%20t%C3%ADtulo.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000556-1d7b71d7b8/Dise%C3%B1o%20sin%20t%C3%ADtulo.jpeg?ph=fa6831c53a",
+              "src": "media/dise-o-sin-t-tulo-fea8ab49.jpeg",
+              "fullSrc": "media/dise-o-sin-t-tulo-fea8ab49.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -4384,7 +4384,7 @@
           "path": "/temporada-25-26/"
         }
       ],
-      "coverImage": "https://fotos.rapsodiaveusliteraries.com/cartells/magmatica.jpg",
+      "coverImage": "media/magmatica-f11ae718.jpg",
       "excerpt": "",
       "imageCount": 4,
       "videoCount": 0,
@@ -4407,8 +4407,8 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/cartells/magmatica.jpg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/cartells/magmatica.jpg",
+              "src": "media/magmatica-f11ae718.jpg",
+              "fullSrc": "media/magmatica-f11ae718.jpg",
               "alt": "Cartell Magmàtica",
               "linkHref": null
             },
@@ -4440,22 +4440,22 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000546-ef82cef82e/IMG-20250129-WA0006.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000546-ef82cef82e/IMG-20250129-WA0006.jpeg?ph=fa6831c53a",
+              "src": "media/img-20250129-wa0006-be6de60d.jpeg",
+              "fullSrc": "media/img-20250129-wa0006-be6de60d.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000556-1d7b71d7b8/Dise%C3%B1o%20sin%20t%C3%ADtulo.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000556-1d7b71d7b8/Dise%C3%B1o%20sin%20t%C3%ADtulo.jpeg?ph=fa6831c53a",
+              "src": "media/dise-o-sin-t-tulo-fea8ab49.jpeg",
+              "fullSrc": "media/dise-o-sin-t-tulo-fea8ab49.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000481-392a5392a8/DIVENDRES%20%281%29.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000481-392a5392a8/DIVENDRES%20%281%29.png?ph=fa6831c53a",
+              "src": "media/divendres-1-7aa4736e.png",
+              "fullSrc": "media/divendres-1-7aa4736e.png",
               "alt": "",
               "linkHref": null
             }
@@ -4489,7 +4489,7 @@
           "path": "/temporada-23-24/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000364-cdb16cdb19/Cartell%20Jes%C3%BAs_page-0001.jpeg?ph=fa6831c53a",
+      "coverImage": "media/cartell-jes-s_page-0001-2b30ce6a.jpeg",
       "excerpt": "",
       "imageCount": 4,
       "videoCount": 0,
@@ -4505,29 +4505,29 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000364-cdb16cdb19/Cartell%20Jes%C3%BAs_page-0001.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000364-cdb16cdb19/Cartell%20Jes%C3%BAs_page-0001.jpeg?ph=fa6831c53a",
+              "src": "media/cartell-jes-s_page-0001-2b30ce6a.jpeg",
+              "fullSrc": "media/cartell-jes-s_page-0001-2b30ce6a.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000350-1f3411f343/Captura%20de%20pantalla%20de%202023-05-23%2013-19-43.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000350-1f3411f343/Captura%20de%20pantalla%20de%202023-05-23%2013-19-43.png?ph=fa6831c53a",
+              "src": "media/captura-de-pantalla-de-2023-05-23-13-19--34b9b131.png",
+              "fullSrc": "media/captura-de-pantalla-de-2023-05-23-13-19--34b9b131.png",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000404-bbabcbbabe/IMG_20230807_153133_edit_142752601745404.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000404-bbabcbbabe/IMG_20230807_153133_edit_142752601745404.jpeg?ph=fa6831c53a",
+              "src": "media/img_20230807_153133_edit_142752601745404-b6f5b5cc.jpeg",
+              "fullSrc": "media/img_20230807_153133_edit_142752601745404-b6f5b5cc.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000392-ad068ad06b/CARTELL-PALAU-I-FABRE.png?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000392-ad068ad06b/CARTELL-PALAU-I-FABRE.png?ph=fa6831c53a",
+              "src": "media/cartell-palau-i-fabre-8f6daa4e.png",
+              "fullSrc": "media/cartell-palau-i-fabre-8f6daa4e.png",
               "alt": "",
               "linkHref": null
             },
@@ -4601,7 +4601,7 @@
           "path": "/temporada-21-22/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000244-c41e6c41e8/Donants-de-veu-400x400-sense-lema.jpeg?ph=fa6831c53a",
+      "coverImage": "media/donants-de-veu-400x400-sense-lema-8f1a7dd7.jpeg",
       "excerpt": "",
       "imageCount": 6,
       "videoCount": 0,
@@ -4659,43 +4659,43 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000244-c41e6c41e8/Donants-de-veu-400x400-sense-lema.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000244-c41e6c41e8/Donants-de-veu-400x400-sense-lema.jpeg?ph=fa6831c53a",
+              "src": "media/donants-de-veu-400x400-sense-lema-8f1a7dd7.jpeg",
+              "fullSrc": "media/donants-de-veu-400x400-sense-lema-8f1a7dd7.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000242-cd424cd426/ra4%29.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000242-cd424cd426/ra4%29.jpeg?ph=fa6831c53a",
+              "src": "media/ra4-f46e3c78.jpeg",
+              "fullSrc": "media/ra4-f46e3c78.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000058-2b1fe2b201/WhatsApp%20Image%202021-07-26%20at%2011.44.56%20%281%29-9.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000058-2b1fe2b201/WhatsApp%20Image%202021-07-26%20at%2011.44.56%20%281%29-9.jpeg?ph=fa6831c53a",
+              "src": "media/whatsapp-image-2021-07-26-at-11-44-56-1--9614f9db.jpeg",
+              "fullSrc": "media/whatsapp-image-2021-07-26-at-11-44-56-1--9614f9db.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000098-3a0343a036/244942573_3031875153714004_2269136753437539051_n.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000098-3a0343a036/244942573_3031875153714004_2269136753437539051_n.jpeg?ph=fa6831c53a",
+              "src": "media/244942573_3031875153714004_2269136753437-8ef7e222.jpeg",
+              "fullSrc": "media/244942573_3031875153714004_2269136753437-8ef7e222.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000022-21d8521d88/cartell%20Buidar_casa%20%282%29-0.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000022-21d8521d88/cartell%20Buidar_casa%20%282%29-0.jpeg?ph=fa6831c53a",
+              "src": "media/cartell-buidar_casa-2--0-d3ef4e9e.jpeg",
+              "fullSrc": "media/cartell-buidar_casa-2--0-d3ef4e9e.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000200-9cf309cf32/ra2.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000200-9cf309cf32/ra2.jpeg?ph=fa6831c53a",
+              "src": "media/ra2-1586ce8b.jpeg",
+              "fullSrc": "media/ra2-1586ce8b.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -4724,7 +4724,7 @@
           "path": "/temporada-17-18/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000558-b674bb674d/llibret%20nadal%20als%20cat%C3%B2lics%20-%20novembre%202019%20v2%20%282%29_page-0010-7.jpeg?ph=fa6831c53a",
+      "coverImage": "media/llibret-nadal-als-cat-lics---novembre-20-05dfdcac.jpeg",
       "excerpt": "",
       "imageCount": 1,
       "videoCount": 0,
@@ -4740,8 +4740,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000558-b674bb674d/llibret%20nadal%20als%20cat%C3%B2lics%20-%20novembre%202019%20v2%20%282%29_page-0010-7.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000558-b674bb674d/llibret%20nadal%20als%20cat%C3%B2lics%20-%20novembre%202019%20v2%20%282%29_page-0010-7.jpeg?ph=fa6831c53a",
+              "src": "media/llibret-nadal-als-cat-lics---novembre-20-05dfdcac.jpeg",
+              "fullSrc": "media/llibret-nadal-als-cat-lics---novembre-20-05dfdcac.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -4783,7 +4783,7 @@
           "path": "/temporada-19-20/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000086-7fb1a7fb1c/poema.png?ph=fa6831c53a",
+      "coverImage": "media/poema-f6ad789b.png",
       "excerpt": "",
       "imageCount": 0,
       "videoCount": 0,
@@ -4856,7 +4856,7 @@
           "path": "/any-2017/"
         }
       ],
-      "coverImage": "https://fotos.rapsodiaveusliteraries.com/imatges/RosaVilanova.jpg",
+      "coverImage": "media/rosavilanova-2d5da1a7.jpg",
       "excerpt": "",
       "imageCount": 0,
       "videoCount": 0,
@@ -5030,7 +5030,7 @@
           "path": "/copia-de-viii-concurs-de-poesia-erotica/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000506-6636c6636d/FEBRER%20-%20CARTELL%209%C3%A8.CONCURS%20POESIA%20ER%C3%92TICA.jpeg?ph=fa6831c53a",
+      "coverImage": "media/febrer---cartell-9-concurs-poesia-er-tic-9352a022.jpeg",
       "excerpt": "Quants anys seguits d'erotisme a Olot són possibles? A Rapsòdia Veus Literàries ens estem acostant als 10.",
       "imageCount": 2,
       "videoCount": 1,
@@ -5077,8 +5077,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000506-6636c6636d/FEBRER%20-%20CARTELL%209%C3%A8.CONCURS%20POESIA%20ER%C3%92TICA.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000506-6636c6636d/FEBRER%20-%20CARTELL%209%C3%A8.CONCURS%20POESIA%20ER%C3%92TICA.jpeg?ph=fa6831c53a",
+              "src": "media/febrer---cartell-9-concurs-poesia-er-tic-9352a022.jpeg",
+              "fullSrc": "media/febrer---cartell-9-concurs-poesia-er-tic-9352a022.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -5089,8 +5089,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000582-26e2f26e31/6.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000582-26e2f26e31/6.jpeg?ph=fa6831c53a",
+              "src": "media/6-105d0e6c.jpeg",
+              "fullSrc": "media/6-105d0e6c.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -5123,7 +5123,7 @@
           "path": "/rosa-vilanova/"
         }
       ],
-      "coverImage": "https://fotos.rapsodiaveusliteraries.com/imatges/RosaVilanova.jpg",
+      "coverImage": "media/rosavilanova-2d5da1a7.jpg",
       "excerpt": "",
       "imageCount": 2,
       "videoCount": 1,
@@ -5139,15 +5139,15 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/imatges/RosaVilanova.jpg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/imatges/RosaVilanova.jpg",
+              "src": "media/rosavilanova-2d5da1a7.jpg",
+              "fullSrc": "media/rosavilanova-2d5da1a7.jpg",
               "alt": "Cartell Rapsodia Veus Literàries Temporada 2025-2026",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/imatges/3%20-%2020170329_204646.jpg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/imatges/3%20-%2020170329_204646.jpg",
+              "src": "media/3---20170329_204646-4616f7d0.jpg",
+              "fullSrc": "media/3---20170329_204646-4616f7d0.jpg",
               "alt": "Cartell Rapsodia Veus Literàries Temporada 2025-2026",
               "linkHref": null
             },
@@ -5195,7 +5195,7 @@
           "path": "/josep-pla/"
         }
       ],
-      "coverImage": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000592-a9dc5a9dc7/CARTELL%20JOSEP%20PLA%20ABRIL.jpeg?ph=fa6831c53a",
+      "coverImage": "media/cartell-josep-pla-abril-48f7f1e1.jpeg",
       "excerpt": "Tant Josep Vicenç Foix com Salvador Espriu coincidiren en que valia la pena destacar la poètica de la prosa de Pla.",
       "imageCount": 1,
       "videoCount": 4,
@@ -5221,8 +5221,8 @@
             },
             {
               "type": "image",
-              "src": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000592-a9dc5a9dc7/CARTELL%20JOSEP%20PLA%20ABRIL.jpeg?ph=fa6831c53a",
-              "fullSrc": "https://fa6831c53a.cbaul-cdnwnd.com/8f047569957b3a9d6c94b0eb3404614c/200000592-a9dc5a9dc7/CARTELL%20JOSEP%20PLA%20ABRIL.jpeg?ph=fa6831c53a",
+              "src": "media/cartell-josep-pla-abril-48f7f1e1.jpeg",
+              "fullSrc": "media/cartell-josep-pla-abril-48f7f1e1.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -5373,7 +5373,7 @@
           "path": "/anne-carson/"
         }
       ],
-      "coverImage": "https://fotos.rapsodiaveusliteraries.com/cartells/annecarson.png",
+      "coverImage": "media/annecarson-1abc7eab.png",
       "excerpt": "Costa reconèixer com en una relació on l'engany és present, l'autoengany és el revers de la moneda. És necessari travessar la llum encegadora de la bellesa i l'encís per poder copsar la foscor darrera l'enlluernament que ens condemna. Anne ",
       "imageCount": 5,
       "videoCount": 1,
@@ -5399,8 +5399,8 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/cartells/annecarson.png",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/cartells/annecarson.png",
+              "src": "media/annecarson-1abc7eab.png",
+              "fullSrc": "media/annecarson-1abc7eab.png",
               "alt": "",
               "linkHref": null
             },
@@ -5441,15 +5441,15 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/imatges/annecarson3.jpeg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/imatges/annecarson3.jpeg",
+              "src": "media/annecarson3-4f89f595.jpeg",
+              "fullSrc": "media/annecarson3-4f89f595.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/imatges/annecarson4.jpeg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/imatges/annecarson4.jpeg",
+              "src": "media/annecarson4-ca11b418.jpeg",
+              "fullSrc": "media/annecarson4-ca11b418.jpeg",
               "alt": "",
               "linkHref": null
             },
@@ -5473,15 +5473,15 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/imatges/annecarson1.jpeg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/imatges/annecarson1.jpeg",
+              "src": "media/annecarson1-a6620543.jpeg",
+              "fullSrc": "media/annecarson1-a6620543.jpeg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/imatges/annecarson5.jpeg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/imatges/annecarson5.jpeg",
+              "src": "media/annecarson5-8ede8725.jpeg",
+              "fullSrc": "media/annecarson5-8ede8725.jpeg",
               "alt": "",
               "linkHref": null
             }
@@ -5512,7 +5512,7 @@
           "path": "/temporada-15-16/"
         }
       ],
-      "coverImage": "https://fotos.rapsodiaveusliteraries.com/cartells/fragancies.jpg",
+      "coverImage": "media/fragancies-e003c62e.jpg",
       "excerpt": "",
       "imageCount": 1,
       "videoCount": 0,
@@ -5528,8 +5528,8 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/cartells/fragancies.jpg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/cartells/fragancies.jpg",
+              "src": "media/fragancies-e003c62e.jpg",
+              "fullSrc": "media/fragancies-e003c62e.jpg",
               "alt": "",
               "linkHref": null
             },
@@ -5569,7 +5569,7 @@
           "path": "/fragancies-a-olot/"
         }
       ],
-      "coverImage": "https://fotos.rapsodiaveusliteraries.com/cartells/fragancies.jpg",
+      "coverImage": "media/fragancies-e003c62e.jpg",
       "excerpt": "al Café Art Fontanella XII el 20 d'octubre de 2018",
       "imageCount": 1,
       "videoCount": 1,
@@ -5590,8 +5590,8 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/cartells/fragancies.jpg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/cartells/fragancies.jpg",
+              "src": "media/fragancies-e003c62e.jpg",
+              "fullSrc": "media/fragancies-e003c62e.jpg",
               "alt": "",
               "linkHref": null
             },
@@ -5730,7 +5730,7 @@
           "path": "/matsuo-basho/"
         }
       ],
-      "coverImage": "https://fotos.rapsodiaveusliteraries.com/cartells/Matsuo_Basho-cartell.jpg",
+      "coverImage": "media/matsuo_basho-cartell-06b98f7e.jpg",
       "excerpt": "Divendres 19 de Juny del 2026 - Els catòlics Olot",
       "imageCount": 4,
       "videoCount": 1,
@@ -5751,8 +5751,8 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/cartells/Matsuo_Basho-cartell.jpg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/cartells/Matsuo_Basho-cartell.jpg",
+              "src": "media/matsuo_basho-cartell-06b98f7e.jpg",
+              "fullSrc": "media/matsuo_basho-cartell-06b98f7e.jpg",
               "alt": "",
               "linkHref": null
             },
@@ -5788,22 +5788,22 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/imatges/matsuo_basho-1.jpg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/imatges/matsuo_basho-1.jpg",
+              "src": "media/matsuo_basho-1-4258273b.jpg",
+              "fullSrc": "media/matsuo_basho-1-4258273b.jpg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/imatges/Matsuo_Basho-3.jpg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/imatges/Matsuo_Basho-3.jpg",
+              "src": "media/matsuo_basho-3-210bdff3.jpg",
+              "fullSrc": "media/matsuo_basho-3-210bdff3.jpg",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/imatges/Matsuo_Basho-2.jpg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/imatges/Matsuo_Basho-2.jpg",
+              "src": "media/matsuo_basho-2-0aea823e.jpg",
+              "fullSrc": "media/matsuo_basho-2-0aea823e.jpg",
               "alt": "",
               "linkHref": null
             },
@@ -5909,7 +5909,7 @@
           "path": "/magmatica-26/"
         }
       ],
-      "coverImage": "https://fotos.rapsodiaveusliteraries.com/cartells/magmatica.jpg",
+      "coverImage": "media/magmatica-f11ae718.jpg",
       "excerpt": "Rapsòdia Veus Literàries, començarà la temporada 2026/2027 amb una col·laboració especial amb MAGMÀTICA 2026, recitant Mercè Bayona. La organitzadora del festival Gisela Arimany ens introdueix en el mon de la poeta amb les seguents reflexio",
       "imageCount": 1,
       "videoCount": 0,
@@ -5945,8 +5945,8 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/cartells/magmatica.jpg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/cartells/magmatica.jpg",
+              "src": "media/magmatica-f11ae718.jpg",
+              "fullSrc": "media/magmatica-f11ae718.jpg",
               "alt": "Cartell Magmàtica",
               "linkHref": null
             },
@@ -6005,7 +6005,7 @@
           "path": "/temporada-26-27/"
         }
       ],
-      "coverImage": "https://fotos.rapsodiaveusliteraries.com/cartells/poesia_extrem.jpg",
+      "coverImage": "media/poesia_extrem-41984b4f.jpg",
       "excerpt": "",
       "imageCount": 1,
       "videoCount": 0,
@@ -6052,8 +6052,8 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/cartells/poesia_extrem.jpg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/cartells/poesia_extrem.jpg",
+              "src": "media/poesia_extrem-41984b4f.jpg",
+              "fullSrc": "media/poesia_extrem-41984b4f.jpg",
               "alt": "",
               "linkHref": null
             }
@@ -6086,7 +6086,7 @@
           "path": "/poesia-a-laltre-extrem/"
         }
       ],
-      "coverImage": "https://fotos.rapsodiaveusliteraries.com/cartells/poesia_extrem.jpg",
+      "coverImage": "media/poesia_extrem-41984b4f.jpg",
       "excerpt": "Des de sempre, una part dels humans interpreta la realitat com un fenomen privat al seu favor. Evidentment, aquesta acció genera l'empobriment de l'altra part, però, al mateix temps, unes inexplicables admiració i enveja de la gran majoria ",
       "imageCount": 3,
       "videoCount": 0,
@@ -6127,8 +6127,8 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/cartells/poesia_extrem.jpg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/cartells/poesia_extrem.jpg",
+              "src": "media/poesia_extrem-41984b4f.jpg",
+              "fullSrc": "media/poesia_extrem-41984b4f.jpg",
               "alt": "",
               "linkHref": null
             },
@@ -6139,15 +6139,15 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/cartells/Imagen1.png",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/cartells/Imagen1.png",
+              "src": "media/imagen1-ff51e4ef.png",
+              "fullSrc": "media/imagen1-ff51e4ef.png",
               "alt": "",
               "linkHref": null
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/cartells/imatge_poesia_a_laltre_extrem.jpg",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/cartells/imatge_poesia_a_laltre_extrem.jpg",
+              "src": "media/imatge_poesia_a_laltre_extrem-b57faa06.jpg",
+              "fullSrc": "media/imatge_poesia_a_laltre_extrem-b57faa06.jpg",
               "alt": "",
               "linkHref": null
             }
@@ -6223,7 +6223,7 @@
           "path": "/philippe-jaccottet2/"
         }
       ],
-      "coverImage": "https://fotos.rapsodiaveusliteraries.com/cartells/philippe_jacottet-1.png%20",
+      "coverImage": "media/philippe_jacottet-1-0e1ea271.png",
       "excerpt": "És possible que el poeta desaparegui dels seus versos?",
       "imageCount": 1,
       "videoCount": 0,
@@ -6244,8 +6244,8 @@
             },
             {
               "type": "image",
-              "src": "https://fotos.rapsodiaveusliteraries.com/cartells/philippe_jacottet-1.png%20",
-              "fullSrc": "https://fotos.rapsodiaveusliteraries.com/cartells/philippe_jacottet-1.png%20",
+              "src": "media/philippe_jacottet-1-0e1ea271.png",
+              "fullSrc": "media/philippe_jacottet-1-0e1ea271.png",
               "alt": "",
               "linkHref": null
             },
