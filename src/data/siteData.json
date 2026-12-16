@@ -5911,7 +5911,7 @@
       ],
       "coverImage": "media/magmatica-f11ae718.jpg",
       "excerpt": "Rapsòdia Veus Literàries, començarà la temporada 2026/2027 amb una col·laboració especial amb MAGMÀTICA 2026, recitant Mercè Bayona. La organitzadora del festival Gisela Arimany ens introdueix en el mon de la poeta amb les seguents reflexio",
-      "imageCount": 1,
+      "imageCount": 4,
       "videoCount": 0,
       "hasPdf": false,
       "sections": [
@@ -5952,13 +5952,34 @@
             },
             {
               "type": "p",
-              "text": "FOTOGRALERIA:",
+              "text": "FOTOGALERIA:",
               "links": []
             },
             {
               "type": "p",
               "text": "( col.laboració de Rapsòdia Veus Literàries al festival de poesia MAGMÀTICA )",
               "links": []
+            },
+            {
+              "type": "image",
+              "src": "media/magmatica-2026-recital-01.jpg",
+              "fullSrc": "media/magmatica-2026-recital-01.jpg",
+              "alt": "Recital de Rapsòdia Veus Literàries a Magmàtica Olot 2026",
+              "linkHref": null
+            },
+            {
+              "type": "image",
+              "src": "media/magmatica-2026-recital-02.jpg",
+              "fullSrc": "media/magmatica-2026-recital-02.jpg",
+              "alt": "Lectura de poemes de Mercè Bayona a Magmàtica 2026",
+              "linkHref": null
+            },
+            {
+              "type": "image",
+              "src": "media/magmatica-2026-recital-03.jpg",
+              "fullSrc": "media/magmatica-2026-recital-03.jpg",
+              "alt": "Col·laboració de Rapsòdia Veus Literàries al festival Magmàtica",
+              "linkHref": null
             }
           ]
         },
@@ -5972,10 +5993,10 @@
             },
             {
               "type": "link",
-              "text": "Reserva la teva plaça",
-              "href": "/sobre-mi/",
+              "text": "Més informació i entrades · Olot Cultura",
+              "href": "https://www.olotcultura.cat/agenda/acte/magmatica-nit-delectronica-i-poesia/",
               "isButton": true,
-              "external": false
+              "external": true
             }
           ]
         }
