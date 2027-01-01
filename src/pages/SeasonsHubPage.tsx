@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowUpRight, Film, Image as ImageIcon } from 'lucide-react';
-import { getRecursiveChildren, getSeasons } from '../lib/site';
+import { getPage, getSeasonActs, getSeasons } from '../lib/site';
 import {
   EDITORIAL_EASE,
   EditorialReveal,
@@ -88,7 +88,10 @@ export function SeasonsHubPage() {
       {/* Seasons Sections */}
       <div className="mt-12 space-y-16">
         {visibleSeasons.map((season) => {
-          const children = getRecursiveChildren(season.path);
+          const children = getSeasonActs(season.path);
+          const subCycles = season.childrenPaths
+            .map((p) => getPage(p))
+            .filter((p): p is NonNullable<typeof p> => p?.category === 'season');
           return (
             <section key={season.path}>
               <div className="flex flex-col items-start justify-between gap-3 pb-4 sm:flex-row sm:items-end">
@@ -102,9 +105,23 @@ export function SeasonsHubPage() {
                     </h2>
                     <span className="font-mono-archival text-xs text-[#847C70]">
                       {children.length}{' '}
-                      {children.length === 1 ? 'pàgina' : 'pàgines'}
+                      {children.length === 1 ? 'acte' : 'actes'}
                     </span>
                   </Link>
+                  {subCycles.length > 0 && (
+                    <div className="mt-1.5 flex flex-wrap items-center gap-2 font-mono-archival text-[11px] tracking-wider text-[#585249] uppercase">
+                      <span>Cicle:</span>
+                      {subCycles.map((sc) => (
+                        <Link
+                          key={sc.path}
+                          to={sc.path}
+                          className="text-[#8C2D1F] underline underline-offset-4 hover:text-[#161412]"
+                        >
+                          {sc.title} →
+                        </Link>
+                      ))}
+                    </div>
+                  )}
                 </div>
                 <Link
                   to={season.path}

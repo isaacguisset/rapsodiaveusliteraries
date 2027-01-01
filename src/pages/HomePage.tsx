@@ -13,7 +13,7 @@ import {
 import {
   getConcursEditions,
   getPage,
-  getRecursiveChildren,
+  getSeasonActs,
   getSeasons,
   resolveAsset,
   siteData,
@@ -35,10 +35,8 @@ export function HomePage() {
   );
 
   const featuredRecitals = useMemo(() => {
-    const t26 = getRecursiveChildren('/temporada-26-27/');
-    const t25 = getRecursiveChildren('/temporada-25-26/').filter(
-      (p) => p.path !== '/calaix-de-poetes-2025-2026/'
-    );
+    const t26 = getSeasonActs('/temporada-26-27/');
+    const t25 = getSeasonActs('/temporada-25-26/');
     return [...t26, ...t25].slice(0, 10);
   }, []);
 
@@ -184,7 +182,10 @@ export function HomePage() {
             { num: '2004', label: 'Primer recital a Sant Andreu de Socarrats' },
             { num: '10', label: "Edicions del Concurs de Poesia Eròtica d'Olot" },
             { num: `${seasons.length}`, label: 'Temporades documentades (2013—2027)' },
-            { num: '65', label: "Pàgines d'arxiu, vídeos i fotogaleries" },
+            {
+              num: `${Object.keys(siteData.pages).length}`,
+              label: "Pàgines d'arxiu, vídeos i fotogaleries",
+            },
           ].map((stat, idx) => (
             <div key={idx} className="px-5 py-6 sm:px-7">
               <div className="font-display text-4xl leading-none text-[#161412] sm:text-5xl">

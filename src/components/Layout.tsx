@@ -11,7 +11,13 @@ import {
   Search,
   X,
 } from 'lucide-react';
-import { getConcursEditions, getSeasons, siteData } from '../lib/site';
+import {
+  getConcursEditions,
+  getPage,
+  getSeasonActs,
+  getSeasons,
+  siteData,
+} from '../lib/site';
 import { SearchModal } from './SearchModal';
 import { EDITORIAL_EASE } from './MotionPrimitives';
 
@@ -32,6 +38,8 @@ export function Layout({ children }: { children: ReactNode }) {
 
   const seasons = getSeasons();
   const concursEditions = getConcursEditions();
+  const currentPage = getPage(location.pathname);
+  const totalPages = Object.keys(siteData.pages).length;
 
   // Close menus on route change
   useEffect(() => {
@@ -132,7 +140,9 @@ export function Layout({ children }: { children: ReactNode }) {
               <Link
                 to="/que-fem/"
                 className={`inline-flex items-center gap-1 text-xs font-medium tracking-[0.14em] uppercase transition-colors ${
-                  isActive('/que-fem') || isActive('/temporada')
+                  isActive('/que-fem') ||
+                  currentPage?.category === 'season' ||
+                  currentPage?.category === 'recital'
                     ? 'text-[#8C2D1F]'
                     : 'text-[#161412] hover:text-[#8C2D1F]'
                 }`}
@@ -154,23 +164,24 @@ export function Layout({ children }: { children: ReactNode }) {
                       <div className="border-b border-[#E4DCCD] px-3 py-1.5 font-mono-archival text-[10px] tracking-widest text-[#847C70] uppercase">
                         Temporades · 2013—2027
                       </div>
-                      <div className="py-1">
-                        {seasons.map((s) => (
-                          <Link
-                            key={s.path}
-                            to={s.path}
-                            className="flex items-center justify-between px-3 py-2 text-sm text-[#161412] transition-colors hover:bg-[#EAE2D3] hover:text-[#8C2D1F]"
-                          >
-                            <span className="font-serif-editorial">
-                              {s.title}
-                            </span>
-                            <span className="font-mono-archival text-[10px] text-[#847C70]">
-                              {s.childrenPaths.length > 0
-                                ? `${s.childrenPaths.length}`
-                                : '—'}
-                            </span>
-                          </Link>
-                        ))}
+                      <div className="max-h-80 overflow-y-auto py-1">
+                        {seasons.map((s) => {
+                          const actCount = getSeasonActs(s.path).length;
+                          return (
+                            <Link
+                              key={s.path}
+                              to={s.path}
+                              className="flex items-center justify-between px-3 py-2 text-sm text-[#161412] transition-colors hover:bg-[#EAE2D3] hover:text-[#8C2D1F]"
+                            >
+                              <span className="font-serif-editorial">
+                                {s.title}
+                              </span>
+                              <span className="font-mono-archival text-[10px] text-[#847C70]">
+                                {actCount > 0 ? `${actCount}` : '—'}
+                              </span>
+                            </Link>
+                          );
+                        })}
                       </div>
                       <div className="border-t border-[#E4DCCD] pt-1">
                         <Link
@@ -434,7 +445,7 @@ export function Layout({ children }: { children: ReactNode }) {
 
           <div className="flex flex-col items-start justify-between gap-3 pt-7 font-mono-archival text-[11px] text-[#847C70] sm:flex-row sm:items-center">
             <span>© {new Date().getFullYear()} Rapsòdia Veus Literàries · Olot</span>
-            <span>Arxiu digital íntegre · 65 pàgines preservades</span>
+            <span>Arxiu digital íntegre · {totalPages} pàgines preservades</span>
           </div>
         </div>
       </footer>

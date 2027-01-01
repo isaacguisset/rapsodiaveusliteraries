@@ -19,6 +19,11 @@
           "href": "/temporada-26-27/",
           "children": [
             {
+              "label": "Xè Concurs de Poesia Eròtica d'Olot",
+              "href": "/x-concurs-de-poesia-erotica/",
+              "children": []
+            },
+            {
               "label": "Philippe Jaccottet",
               "href": "/philippe-jaccottet2/",
               "children": []
@@ -26,6 +31,11 @@
             {
               "label": "Poesia a l'altre extrem",
               "href": "/poesia-a-laltre-extrem/",
+              "children": []
+            },
+            {
+              "label": "Magmàtica 2026",
+              "href": "/magmatica-26/",
               "children": []
             }
           ]
@@ -35,12 +45,7 @@
           "href": "/temporada-25-26/",
           "children": [
             {
-              "label": "Magmàtica 2026",
-              "href": "/magmatica-26/",
-              "children": []
-            },
-            {
-              "label": "Calaix de poetes 2025-2026",
+              "label": "Calaix de poetes 2025–2026",
               "href": "/calaix-de-poetes-2025-2026/",
               "children": [
                 {
@@ -64,6 +69,11 @@
                   "children": []
                 },
                 {
+                  "label": "IXè Concurs de Poesia Eròtica d'Olot",
+                  "href": "/copia-de-viii-concurs-de-poesia-erotica/",
+                  "children": []
+                },
+                {
                   "label": "Montserrat Llorens",
                   "href": "/montserrat-llorens/",
                   "children": []
@@ -74,7 +84,7 @@
                   "children": []
                 },
                 {
-                  "label": "Dialèctica Xarnerat",
+                  "label": "Dialèctrica · Xarnera't",
                   "href": "/dialectrica-xarnerat/",
                   "children": []
                 },
@@ -84,15 +94,26 @@
                   "children": []
                 }
               ]
+            }
+          ]
+        },
+        {
+          "label": "Temporada 2024–2025",
+          "href": "/temporada-24-25/",
+          "children": [
+            {
+              "label": "Jordi Fornos",
+              "href": "/jordi-fornos/",
+              "children": []
+            },
+            {
+              "label": "VIII Concurs de Poesia Eròtica d'Olot",
+              "href": "/viii-concurs-de-poesia-erotica/",
+              "children": []
             },
             {
               "label": "El pes i la pols",
               "href": "/copia-de-el-pes-i-la-pols/",
-              "children": []
-            },
-            {
-              "label": "Jordi Fornos",
-              "href": "/jordi-fornos/",
               "children": []
             }
           ]
@@ -102,23 +123,39 @@
           "href": "/temporada-23-24/",
           "children": [
             {
+              "label": "VII Concurs de Poesia Eròtica d'Olot",
+              "href": "/vii-concurs-de-poesia-erotica/",
+              "children": []
+            },
+            {
               "label": "Gioconda Belli",
               "href": "/gioconda-belli/",
               "children": []
-            },
+            }
+          ]
+        },
+        {
+          "label": "Temporada 2022–2023",
+          "href": "/temporada-22-23/",
+          "children": [
             {
               "label": "Josep Palau i Fabre",
               "href": "/palau-i-fabre/",
               "children": []
             },
             {
-              "label": "Jesús, una història polèmica",
+              "label": "Gabriel Ferrater",
+              "href": "/ferrater/",
+              "children": []
+            },
+            {
+              "label": "Jesús, una història polèmica (Lectura dramatitzada)",
               "href": "/jesus-una-historia-polemica2/",
               "children": []
             },
             {
-              "label": "Gabriel Ferrater",
-              "href": "/ferrater/",
+              "label": "VI Concurs de Poesia Eròtica d'Olot",
+              "href": "/copia-de-v-concurs-de-poesia-erotica-dolot/",
               "children": []
             }
           ]
@@ -127,6 +164,11 @@
           "label": "Temporada 2021–2022",
           "href": "/temporada-21-22/",
           "children": [
+            {
+              "label": "V Concurs de Poesia Eròtica d'Olot",
+              "href": "/copia-de-iv-concurs-de-poesia-erotica-dolot/",
+              "children": []
+            },
             {
               "label": "Hem de buidar la casa",
               "href": "/hem-de-buidar-la-casa/",
@@ -138,10 +180,16 @@
               "children": []
             },
             {
-              "label": "Donants de veu",
-              "href": "/donants-de-veu/",
+              "label": "Concentracions dilluns",
+              "href": "/concentracions-dilluns/",
               "children": []
-            },
+            }
+          ]
+        },
+        {
+          "label": "Temporada 2020–2021",
+          "href": "/temporada-20-21/",
+          "children": [
             {
               "label": "Poesia a la fresca",
               "href": "/poesia-a-la-fresca/",
@@ -158,29 +206,23 @@
               "children": []
             },
             {
+              "label": "Donants de veu",
+              "href": "/donants-de-veu/",
+              "children": []
+            },
+            {
+              "label": "IV Concurs de Poesia Eròtica d'Olot",
+              "href": "/copia-de-iii-concurs-de-poesia-erotica-dolot/",
+              "children": []
+            },
+            {
               "label": "83è Recital de Poesia",
               "href": "/83e-recital-de-poesia/",
               "children": []
             },
             {
-              "label": "Jesús, una història polèmica",
+              "label": "Jesús, una història polèmica (Presentació)",
               "href": "/jesus-una-historia-polemica/",
-              "children": []
-            },
-            {
-              "label": "Concentracions dilluns",
-              "href": "/concentracions-dilluns/",
-              "children": []
-            }
-          ]
-        },
-        {
-          "label": "Temporada 2019–2020",
-          "href": "/temporada-19-20/",
-          "children": [
-            {
-              "label": "Poema de Nadal 2019",
-              "href": "/poema-de-nadal-2019/",
               "children": []
             },
             {
@@ -206,14 +248,30 @@
           ]
         },
         {
-          "label": "Temporada 2017–2018",
-          "href": "/temporada-17-18/",
-          "children": []
+          "label": "Temporada 2019–2020",
+          "href": "/temporada-19-20/",
+          "children": [
+            {
+              "label": "III Concurs de Poesia Eròtica d'Olot",
+              "href": "/copia-de-ii-concurs-de-poesia-erotica-dolot/",
+              "children": []
+            },
+            {
+              "label": "Poema de Nadal 2019",
+              "href": "/poema-de-nadal-2019/",
+              "children": []
+            }
+          ]
         },
         {
-          "label": "Temporada 2015–2016",
-          "href": "/temporada-15-16/",
+          "label": "Temporada 2018–2019",
+          "href": "/temporada-18-19/",
           "children": [
+            {
+              "label": "II Concurs de Poesia Eròtica d'Olot",
+              "href": "/copia-de-i-concurs-de-poesia-erotica-dolot/",
+              "children": []
+            },
             {
               "label": "Fragàncies a Olot",
               "href": "/fragancies-a-olot/",
@@ -222,14 +280,52 @@
           ]
         },
         {
-          "label": "Temporada 2013–2014",
-          "href": "/any-2017/",
+          "label": "Temporada 2017–2018",
+          "href": "/temporada-17-18/",
+          "children": [
+            {
+              "label": "I Concurs de Poesia Eròtica d'Olot",
+              "href": "/i-concurs-de-poesia-erotica-dolot/",
+              "children": []
+            },
+            {
+              "label": "Conte de Nadal (2017)",
+              "href": "/poema-de-nadal-2017/",
+              "children": []
+            },
+            {
+              "label": "Una parella oberta",
+              "href": "/una-parella-oberta/",
+              "children": []
+            }
+          ]
+        },
+        {
+          "label": "Temporada 2016–2017",
+          "href": "/temporada-16-17/",
           "children": [
             {
               "label": "Rosa Vilanova",
               "href": "/rosa-vilanova/",
               "children": []
-            },
+            }
+          ]
+        },
+        {
+          "label": "Temporada 2014–2015",
+          "href": "/temporada-14-15/",
+          "children": [
+            {
+              "label": "Poema de Nadal 2014",
+              "href": "/poema-de-nadal-20142/",
+              "children": []
+            }
+          ]
+        },
+        {
+          "label": "Temporada 2013–2014",
+          "href": "/temporada-13-14/",
+          "children": [
             {
               "label": "Encara les paraules",
               "href": "/encara-les-paraules/",
@@ -239,28 +335,6 @@
               "label": "A Porta Tancada",
               "href": "/a-porta-tancada/",
               "children": []
-            },
-            {
-              "label": "Poema de Nadal 2014",
-              "href": "/poema-de-nadal-20142/",
-              "children": []
-            },
-            {
-              "label": "Una parella oberta",
-              "href": "/una-parella-oberta/",
-              "children": [
-                {
-                  "label": "Any 2014",
-                  "href": "/copia-de-any-2017/",
-                  "children": [
-                    {
-                      "label": "Any 2013",
-                      "href": "/any-2013/",
-                      "children": []
-                    }
-                  ]
-                }
-              ]
             }
           ]
         }
@@ -347,13 +421,13 @@
       "pagePath": "/copia-de-fernando-pessoa-robaiyat/"
     },
     {
-      "date": "2025-11-14",
+      "date": "2025-11-21",
       "year": 2025,
       "month": 10,
-      "day": 14,
-      "title": "Dialèctica Xarnerat",
+      "day": 21,
+      "title": "Dialèctrica · Xarnera't",
       "subtitle": "Poesia instrumental",
-      "dayLabel": "Divendres, 14 de novembre de 2025",
+      "dayLabel": "Divendres, 21 de novembre de 2025",
       "time": "20:00h",
       "venue": "Centre \"Els Catòlics\" d'Olot",
       "pagePath": "/dialectrica-xarnerat/"
@@ -624,7 +698,7 @@
       "title": "A Porta Tancada",
       "category": "recital",
       "seasonLabel": "Temporada 2013–2014",
-      "parentPath": "/any-2017/",
+      "parentPath": "/temporada-13-14/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -637,7 +711,7 @@
         },
         {
           "label": "Temporada 2013–2014",
-          "path": "/any-2017/"
+          "path": "/temporada-13-14/"
         },
         {
           "label": "A Porta Tancada",
@@ -688,7 +762,7 @@
       "title": "Encara les paraules",
       "category": "recital",
       "seasonLabel": "Temporada 2013–2014",
-      "parentPath": "/any-2017/",
+      "parentPath": "/temporada-13-14/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -701,7 +775,7 @@
         },
         {
           "label": "Temporada 2013–2014",
-          "path": "/any-2017/"
+          "path": "/temporada-13-14/"
         },
         {
           "label": "Encara les paraules",
@@ -725,6 +799,11 @@
             {
               "type": "h1",
               "text": "Espectacle \"Encara les paraules\"",
+              "links": []
+            },
+            {
+              "type": "p",
+              "text": "8 d'agost de 2014 · Pati de l'Hospici, Olot.",
               "links": []
             },
             {
@@ -778,7 +857,7 @@
         }
       ],
       "coverImage": "media/poema-f6ad789b.png",
-      "excerpt": "21 de desembre de 2021. Teratre Pere Serrat dels Catòlics d'Olot",
+      "excerpt": "21 i 26 de desembre de 2019 · Teatre Pere Serrat dels Catòlics d'Olot i Centre Sociocultural de Sant Joan les Fonts.",
       "imageCount": 6,
       "videoCount": 1,
       "hasPdf": false,
@@ -793,7 +872,7 @@
             },
             {
               "type": "p",
-              "text": "21 de desembre de 2021. Teratre Pere Serrat dels Catòlics d'Olot",
+              "text": "21 i 26 de desembre de 2019 · Teatre Pere Serrat dels Catòlics d'Olot i Centre Sociocultural de Sant Joan les Fonts",
               "links": []
             },
             {
@@ -857,8 +936,8 @@
       "path": "/25-anys-dantologia-poetica/",
       "title": "25 anys d'antologia poètica",
       "category": "recital",
-      "seasonLabel": "Temporada 2019–2020",
-      "parentPath": "/temporada-19-20/",
+      "seasonLabel": "Temporada 2020–2021",
+      "parentPath": "/temporada-20-21/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -870,8 +949,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2019–2020",
-          "path": "/temporada-19-20/"
+          "label": "Temporada 2020–2021",
+          "path": "/temporada-20-21/"
         },
         {
           "label": "25 anys d'antologia poètica",
@@ -931,8 +1010,8 @@
       "path": "/mirall-ustori/",
       "title": "Mirall Ustori",
       "category": "recital",
-      "seasonLabel": "Temporada 2019–2020",
-      "parentPath": "/temporada-19-20/",
+      "seasonLabel": "Temporada 2020–2021",
+      "parentPath": "/temporada-20-21/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -944,8 +1023,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2019–2020",
-          "path": "/temporada-19-20/"
+          "label": "Temporada 2020–2021",
+          "path": "/temporada-20-21/"
         },
         {
           "label": "Mirall Ustori",
@@ -1024,8 +1103,8 @@
       "path": "/iv-recital-de-poesia-dolot/",
       "title": "IV Recital de Poesia d'Olot",
       "category": "recital",
-      "seasonLabel": "Temporada 2019–2020",
-      "parentPath": "/temporada-19-20/",
+      "seasonLabel": "Temporada 2020–2021",
+      "parentPath": "/temporada-20-21/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -1037,8 +1116,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2019–2020",
-          "path": "/temporada-19-20/"
+          "label": "Temporada 2020–2021",
+          "path": "/temporada-20-21/"
         },
         {
           "label": "IV Recital de Poesia d'Olot",
@@ -1079,8 +1158,8 @@
       "path": "/contes-de-nadal/",
       "title": "Contes de Nadal",
       "category": "recital",
-      "seasonLabel": "Temporada 2019–2020",
-      "parentPath": "/temporada-19-20/",
+      "seasonLabel": "Temporada 2020–2021",
+      "parentPath": "/temporada-20-21/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -1092,8 +1171,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2019–2020",
-          "path": "/temporada-19-20/"
+          "label": "Temporada 2020–2021",
+          "path": "/temporada-20-21/"
         },
         {
           "label": "Contes de Nadal",
@@ -1212,12 +1291,17 @@
       "childrenPaths": [
         "/temporada-26-27/",
         "/temporada-25-26/",
+        "/temporada-24-25/",
         "/temporada-23-24/",
+        "/temporada-22-23/",
         "/temporada-21-22/",
+        "/temporada-20-21/",
         "/temporada-19-20/",
+        "/temporada-18-19/",
         "/temporada-17-18/",
-        "/temporada-15-16/",
-        "/any-2017/"
+        "/temporada-16-17/",
+        "/temporada-14-15/",
+        "/temporada-13-14/"
       ],
       "breadcrumbs": [
         {
@@ -1242,62 +1326,97 @@
           "items": [
             {
               "type": "h1",
-              "text": "Que fem?",
+              "text": "Què fem?",
               "links": []
             },
             {
               "type": "link",
-              "text": "Temporada 26-27",
+              "text": "Temporada 2026–2027",
               "href": "/temporada-26-27/",
               "isButton": true,
               "external": false
             },
             {
               "type": "link",
-              "text": "Temporada 25-26",
+              "text": "Temporada 2025–2026",
               "href": "/temporada-25-26/",
               "isButton": true,
               "external": false
             },
             {
               "type": "link",
-              "text": "Temporada 23-24",
+              "text": "Temporada 2024–2025",
+              "href": "/temporada-24-25/",
+              "isButton": true,
+              "external": false
+            },
+            {
+              "type": "link",
+              "text": "Temporada 2023–2024",
               "href": "/temporada-23-24/",
               "isButton": true,
               "external": false
             },
             {
               "type": "link",
-              "text": "Temporada 21-22",
+              "text": "Temporada 2022–2023",
+              "href": "/temporada-22-23/",
+              "isButton": true,
+              "external": false
+            },
+            {
+              "type": "link",
+              "text": "Temporada 2021–2022",
               "href": "/temporada-21-22/",
               "isButton": true,
               "external": false
             },
             {
               "type": "link",
-              "text": "Temporada 19-20",
+              "text": "Temporada 2020–2021",
+              "href": "/temporada-20-21/",
+              "isButton": true,
+              "external": false
+            },
+            {
+              "type": "link",
+              "text": "Temporada 2019–2020",
               "href": "/temporada-19-20/",
               "isButton": true,
               "external": false
             },
             {
               "type": "link",
-              "text": "Temporada 17-18",
+              "text": "Temporada 2018–2019",
+              "href": "/temporada-18-19/",
+              "isButton": true,
+              "external": false
+            },
+            {
+              "type": "link",
+              "text": "Temporada 2017–2018",
               "href": "/temporada-17-18/",
               "isButton": true,
               "external": false
             },
             {
               "type": "link",
-              "text": "Temporada 15-16",
-              "href": "/temporada-15-16/",
+              "text": "Temporada 2016–2017",
+              "href": "/temporada-16-17/",
               "isButton": true,
               "external": false
             },
             {
               "type": "link",
-              "text": "Temporada 14-13",
-              "href": "/any-2017/",
+              "text": "Temporada 2014–2015",
+              "href": "/temporada-14-15/",
+              "isButton": true,
+              "external": false
+            },
+            {
+              "type": "link",
+              "text": "Temporada 2013–2014",
+              "href": "/temporada-13-14/",
               "isButton": true,
               "external": false
             }
@@ -1427,8 +1546,8 @@
       "path": "/poema-de-nadal-20142/",
       "title": "Poema de Nadal 2014",
       "category": "recital",
-      "seasonLabel": "Temporada 2013–2014",
-      "parentPath": "/any-2017/",
+      "seasonLabel": "Temporada 2014–2015",
+      "parentPath": "/temporada-14-15/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -1440,8 +1559,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2013–2014",
-          "path": "/any-2017/"
+          "label": "Temporada 2014–2015",
+          "path": "/temporada-14-15/"
         },
         {
           "label": "Poema de Nadal 2014",
@@ -1449,7 +1568,7 @@
         }
       ],
       "coverImage": "media/cartell-del-poema-de-nadal-2-c771b091.jpeg",
-      "excerpt": "",
+      "excerpt": "30 de desembre de 2014 · Biblioteca Marià Vayreda d'Olot.",
       "imageCount": 6,
       "videoCount": 0,
       "hasPdf": false,
@@ -1460,6 +1579,11 @@
             {
               "type": "h1",
               "text": "Poema de Nadal 2014",
+              "links": []
+            },
+            {
+              "type": "p",
+              "text": "30 de desembre de 2014 · Biblioteca Marià Vayreda d'Olot.",
               "links": []
             },
             {
@@ -1510,10 +1634,10 @@
     },
     "/jesus-una-historia-polemica/": {
       "path": "/jesus-una-historia-polemica/",
-      "title": "Jesús, una història polèmica",
+      "title": "Jesús, una història polèmica (Presentació)",
       "category": "recital",
-      "seasonLabel": "Temporada 2021–2022",
-      "parentPath": "/temporada-21-22/",
+      "seasonLabel": "Temporada 2020–2021",
+      "parentPath": "/temporada-20-21/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -1525,16 +1649,16 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2021–2022",
-          "path": "/temporada-21-22/"
+          "label": "Temporada 2020–2021",
+          "path": "/temporada-20-21/"
         },
         {
-          "label": "Jesús, una història polèmica",
+          "label": "Jesús, una història polèmica (Presentació)",
           "path": "/jesus-una-historia-polemica/"
         }
       ],
       "coverImage": "media/20210424_presentacio-llibre-lluis-busque-3b120871.jpeg",
-      "excerpt": "24 d'abril de 2021. Arxiu Comarcal d'Olot.",
+      "excerpt": "24 d'abril de 2021 · Arxiu Comarcal de la Garrotxa. Presentació del llibre de Lluís Busquets amb escenificació de fragments.",
       "imageCount": 3,
       "videoCount": 1,
       "hasPdf": false,
@@ -1597,8 +1721,8 @@
       "path": "/83e-recital-de-poesia/",
       "title": "83è Recital de Poesia",
       "category": "recital",
-      "seasonLabel": "Temporada 2021–2022",
-      "parentPath": "/temporada-21-22/",
+      "seasonLabel": "Temporada 2020–2021",
+      "parentPath": "/temporada-20-21/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -1610,8 +1734,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2021–2022",
-          "path": "/temporada-21-22/"
+          "label": "Temporada 2020–2021",
+          "path": "/temporada-20-21/"
         },
         {
           "label": "83è Recital de Poesia",
@@ -1657,8 +1781,8 @@
       "path": "/jampo-2021/",
       "title": "Jampo 2021",
       "category": "recital",
-      "seasonLabel": "Temporada 2021–2022",
-      "parentPath": "/temporada-21-22/",
+      "seasonLabel": "Temporada 2020–2021",
+      "parentPath": "/temporada-20-21/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -1670,8 +1794,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2021–2022",
-          "path": "/temporada-21-22/"
+          "label": "Temporada 2020–2021",
+          "path": "/temporada-20-21/"
         },
         {
           "label": "Jampo 2021",
@@ -1740,8 +1864,8 @@
       "path": "/fantasiant/",
       "title": "Fantasiant",
       "category": "recital",
-      "seasonLabel": "Temporada 2021–2022",
-      "parentPath": "/temporada-21-22/",
+      "seasonLabel": "Temporada 2020–2021",
+      "parentPath": "/temporada-20-21/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -1753,8 +1877,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2021–2022",
-          "path": "/temporada-21-22/"
+          "label": "Temporada 2020–2021",
+          "path": "/temporada-20-21/"
         },
         {
           "label": "Fantasiant",
@@ -1803,8 +1927,8 @@
       "path": "/poesia-a-la-fresca/",
       "title": "Poesia a la fresca",
       "category": "recital",
-      "seasonLabel": "Temporada 2021–2022",
-      "parentPath": "/temporada-21-22/",
+      "seasonLabel": "Temporada 2020–2021",
+      "parentPath": "/temporada-20-21/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -1816,8 +1940,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2021–2022",
-          "path": "/temporada-21-22/"
+          "label": "Temporada 2020–2021",
+          "path": "/temporada-20-21/"
         },
         {
           "label": "Poesia a la fresca",
@@ -1862,8 +1986,8 @@
       "path": "/donants-de-veu/",
       "title": "Donants de veu",
       "category": "recital",
-      "seasonLabel": "Temporada 2021–2022",
-      "parentPath": "/temporada-21-22/",
+      "seasonLabel": "Temporada 2020–2021",
+      "parentPath": "/temporada-20-21/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -1875,8 +1999,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2021–2022",
-          "path": "/temporada-21-22/"
+          "label": "Temporada 2020–2021",
+          "path": "/temporada-20-21/"
         },
         {
           "label": "Donants de veu",
@@ -2122,11 +2246,9 @@
       "path": "/una-parella-oberta/",
       "title": "Una parella oberta",
       "category": "recital",
-      "seasonLabel": "Temporada 2013–2014",
-      "parentPath": "/any-2017/",
-      "childrenPaths": [
-        "/copia-de-any-2017/"
-      ],
+      "seasonLabel": "Temporada 2017–2018",
+      "parentPath": "/temporada-17-18/",
+      "childrenPaths": [],
       "breadcrumbs": [
         {
           "label": "Inici",
@@ -2137,8 +2259,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2013–2014",
-          "path": "/any-2017/"
+          "label": "Temporada 2017–2018",
+          "path": "/temporada-17-18/"
         },
         {
           "label": "Una parella oberta",
@@ -2263,7 +2385,7 @@
       "path": "/i-concurs-de-poesia-erotica-dolot/",
       "title": "I Concurs de Poesia Eròtica d'Olot",
       "category": "concurs-edition",
-      "seasonLabel": "Concurs de Poesia Eròtica",
+      "seasonLabel": "Concurs Eròtica · Temporada 2017–2018",
       "parentPath": "/concurs-de-poesia-erotica/",
       "childrenPaths": [],
       "breadcrumbs": [
@@ -2281,7 +2403,7 @@
         }
       ],
       "coverImage": "media/20180619_151334-8d2f8199.jpeg",
-      "excerpt": "El perquè d'un concurs de poesia eròtica?",
+      "excerpt": "Febrer de 2018 · Naixement i 1a edició del Concurs de Poesia Eròtica de la Ciutat d'Olot impulsat per Rapsòdia Veus Literàries.",
       "imageCount": 2,
       "videoCount": 0,
       "hasPdf": false,
@@ -2351,7 +2473,7 @@
       "path": "/copia-de-i-concurs-de-poesia-erotica-dolot/",
       "title": "II Concurs de Poesia Eròtica d'Olot",
       "category": "concurs-edition",
-      "seasonLabel": "Concurs de Poesia Eròtica",
+      "seasonLabel": "Concurs Eròtica · Temporada 2018–2019",
       "parentPath": "/concurs-de-poesia-erotica/",
       "childrenPaths": [],
       "breadcrumbs": [
@@ -2440,7 +2562,7 @@
       "path": "/copia-de-ii-concurs-de-poesia-erotica-dolot/",
       "title": "III Concurs de Poesia Eròtica d'Olot",
       "category": "concurs-edition",
-      "seasonLabel": "Concurs de Poesia Eròtica",
+      "seasonLabel": "Concurs Eròtica · Temporada 2019–2020",
       "parentPath": "/concurs-de-poesia-erotica/",
       "childrenPaths": [],
       "breadcrumbs": [
@@ -2457,8 +2579,8 @@
           "path": "/copia-de-ii-concurs-de-poesia-erotica-dolot/"
         }
       ],
-      "coverImage": "media/3r2-679aee43.png",
-      "excerpt": "",
+      "coverImage": "media/3r1-b636187c.png",
+      "excerpt": "1 de març de 2020 · Sala El Torín d'Olot. Clausura poètica del Carnaval d'Olot amb prop d'una vuitantena d'obres i música de Clara Sánchez-Castro i Elisa Planagumà.",
       "imageCount": 2,
       "videoCount": 0,
       "hasPdf": false,
@@ -2493,7 +2615,7 @@
       "path": "/copia-de-iii-concurs-de-poesia-erotica-dolot/",
       "title": "IV Concurs de Poesia Eròtica d'Olot",
       "category": "concurs-edition",
-      "seasonLabel": "Concurs de Poesia Eròtica",
+      "seasonLabel": "Concurs Eròtica · Temporada 2020–2021",
       "parentPath": "/concurs-de-poesia-erotica/",
       "childrenPaths": [],
       "breadcrumbs": [
@@ -2511,7 +2633,7 @@
         }
       ],
       "coverImage": "media/20210614_102557-774fb4d9.jpeg",
-      "excerpt": "Lliurament premis IV concurs poesia eròtica d'Olot",
+      "excerpt": "13 de juny de 2021 · Sala El Torín d'Olot. Lliurament de premis i lectura dels 23 poemes finalistes del IV Concurs de Poesia Eròtica d'Olot.",
       "imageCount": 2,
       "videoCount": 11,
       "hasPdf": false,
@@ -2642,7 +2764,7 @@
       "path": "/copia-de-iv-concurs-de-poesia-erotica-dolot/",
       "title": "V Concurs de Poesia Eròtica d'Olot",
       "category": "concurs-edition",
-      "seasonLabel": "Concurs de Poesia Eròtica",
+      "seasonLabel": "Concurs Eròtica · Temporada 2021–2022",
       "parentPath": "/concurs-de-poesia-erotica/",
       "childrenPaths": [],
       "breadcrumbs": [
@@ -2660,7 +2782,7 @@
         }
       ],
       "coverImage": "media/20220308_140218-6ad21f1e.jpeg",
-      "excerpt": "",
+      "excerpt": "Març de 2022 · 5a edició del Concurs de Poesia Eròtica d'Olot, amb lectura dels poemes finalistes i lliurament de guardons.",
       "imageCount": 1,
       "videoCount": 1,
       "hasPdf": false,
@@ -2694,7 +2816,7 @@
       "path": "/copia-de-v-concurs-de-poesia-erotica-dolot/",
       "title": "VI Concurs de Poesia Eròtica d'Olot",
       "category": "concurs-edition",
-      "seasonLabel": "Concurs de Poesia Eròtica",
+      "seasonLabel": "Concurs Eròtica · Temporada 2022–2023",
       "parentPath": "/concurs-de-poesia-erotica/",
       "childrenPaths": [],
       "breadcrumbs": [
@@ -2712,7 +2834,7 @@
         }
       ],
       "coverImage": "media/captura-de-pantalla-de-2023-05-23-21-50--493ec255.png",
-      "excerpt": "",
+      "excerpt": "Diumenge 26 de febrer de 2023 · Gala i lliurament de premis del VI Concurs de Poesia Eròtica d'Olot al Teatre Pere Serrat dels Catòlics.",
       "imageCount": 5,
       "videoCount": 3,
       "hasPdf": false,
@@ -2981,8 +3103,8 @@
       "path": "/ferrater/",
       "title": "Gabriel Ferrater",
       "category": "recital",
-      "seasonLabel": "Temporada 2023–2024",
-      "parentPath": "/temporada-23-24/",
+      "seasonLabel": "Temporada 2022–2023",
+      "parentPath": "/temporada-22-23/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -2994,8 +3116,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2023–2024",
-          "path": "/temporada-23-24/"
+          "label": "Temporada 2022–2023",
+          "path": "/temporada-22-23/"
         },
         {
           "label": "Gabriel Ferrater",
@@ -3040,10 +3162,10 @@
     },
     "/jesus-una-historia-polemica2/": {
       "path": "/jesus-una-historia-polemica2/",
-      "title": "Jesús, una història polèmica",
+      "title": "Jesús, una història polèmica (Lectura dramatitzada)",
       "category": "recital",
-      "seasonLabel": "Temporada 2023–2024",
-      "parentPath": "/temporada-23-24/",
+      "seasonLabel": "Temporada 2022–2023",
+      "parentPath": "/temporada-22-23/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -3055,16 +3177,16 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2023–2024",
-          "path": "/temporada-23-24/"
+          "label": "Temporada 2022–2023",
+          "path": "/temporada-22-23/"
         },
         {
-          "label": "Jesús, una història polèmica",
+          "label": "Jesús, una història polèmica (Lectura dramatitzada)",
           "path": "/jesus-una-historia-polemica2/"
         }
       ],
       "coverImage": "media/cartell-jes-s_page-0001-2b30ce6a.jpeg",
-      "excerpt": "30 d'abril de 2023. Teatre Pere Serrat dels Catòlics d'Olot.",
+      "excerpt": "30 d'abril de 2023 · Lectura dramatitzada al Teatre Pere Serrat dels Catòlics d'Olot.",
       "imageCount": 3,
       "videoCount": 0,
       "hasPdf": false,
@@ -3121,8 +3243,8 @@
       "path": "/palau-i-fabre/",
       "title": "Josep Palau i Fabre",
       "category": "recital",
-      "seasonLabel": "Temporada 2023–2024",
-      "parentPath": "/temporada-23-24/",
+      "seasonLabel": "Temporada 2022–2023",
+      "parentPath": "/temporada-22-23/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -3134,8 +3256,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2023–2024",
-          "path": "/temporada-23-24/"
+          "label": "Temporada 2022–2023",
+          "path": "/temporada-22-23/"
         },
         {
           "label": "Josep Palau i Fabre",
@@ -3378,7 +3500,7 @@
     },
     "/dialectrica-xarnerat/": {
       "path": "/dialectrica-xarnerat/",
-      "title": "Dialèctica Xarnerat",
+      "title": "Dialèctrica · Xarnera't",
       "category": "recital",
       "seasonLabel": "Temporada 2025–2026",
       "parentPath": "/calaix-de-poetes-2025-2026/",
@@ -3397,11 +3519,11 @@
           "path": "/temporada-25-26/"
         },
         {
-          "label": "Calaix de poetes 2025-2026",
+          "label": "Calaix de poetes 2025–2026",
           "path": "/calaix-de-poetes-2025-2026/"
         },
         {
-          "label": "Dialèctica Xarnerat",
+          "label": "Dialèctrica · Xarnera't",
           "path": "/dialectrica-xarnerat/"
         }
       ],
@@ -3492,7 +3614,7 @@
           "path": "/temporada-25-26/"
         },
         {
-          "label": "Calaix de poetes 2025-2026",
+          "label": "Calaix de poetes 2025–2026",
           "path": "/calaix-de-poetes-2025-2026/"
         },
         {
@@ -3576,7 +3698,7 @@
           "path": "/temporada-25-26/"
         },
         {
-          "label": "Calaix de poetes 2025-2026",
+          "label": "Calaix de poetes 2025–2026",
           "path": "/calaix-de-poetes-2025-2026/"
         },
         {
@@ -3638,8 +3760,8 @@
       "path": "/jordi-fornos/",
       "title": "Jordi Fornos",
       "category": "recital",
-      "seasonLabel": "Temporada 2025–2026",
-      "parentPath": "/temporada-25-26/",
+      "seasonLabel": "Temporada 2024–2025",
+      "parentPath": "/temporada-24-25/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -3651,8 +3773,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2025–2026",
-          "path": "/temporada-25-26/"
+          "label": "Temporada 2024–2025",
+          "path": "/temporada-24-25/"
         },
         {
           "label": "Jordi Fornos",
@@ -3740,7 +3862,7 @@
           "path": "/temporada-25-26/"
         },
         {
-          "label": "Calaix de poetes 2025-2026",
+          "label": "Calaix de poetes 2025–2026",
           "path": "/calaix-de-poetes-2025-2026/"
         },
         {
@@ -3870,7 +3992,7 @@
           "path": "/temporada-25-26/"
         },
         {
-          "label": "Calaix de poetes 2025-2026",
+          "label": "Calaix de poetes 2025–2026",
           "path": "/calaix-de-poetes-2025-2026/"
         },
         {
@@ -3984,7 +4106,7 @@
       "path": "/vii-concurs-de-poesia-erotica/",
       "title": "VII Concurs de Poesia Eròtica d'Olot",
       "category": "concurs-edition",
-      "seasonLabel": "Concurs de Poesia Eròtica",
+      "seasonLabel": "Concurs Eròtica · Temporada 2023–2024",
       "parentPath": "/concurs-de-poesia-erotica/",
       "childrenPaths": [],
       "breadcrumbs": [
@@ -4002,7 +4124,7 @@
         }
       ],
       "coverImage": "media/chatgpt-image-25-ene-2026-20_23_02-1-6c0f777a.png",
-      "excerpt": "Diumenge 18 de Febrer de 2024 a les 18h",
+      "excerpt": "Diumenge 18 de febrer de 2024, 18:00 h · Lliurament de premis del VII Concurs de Poesia Eròtica d'Olot a la sala Pere Serrat d'Els Catòlics.",
       "imageCount": 1,
       "videoCount": 0,
       "hasPdf": false,
@@ -4055,7 +4177,7 @@
       "path": "/viii-concurs-de-poesia-erotica/",
       "title": "VIII Concurs de Poesia Eròtica d'Olot",
       "category": "concurs-edition",
-      "seasonLabel": "Concurs de Poesia Eròtica",
+      "seasonLabel": "Concurs Eròtica · Temporada 2024–2025",
       "parentPath": "/concurs-de-poesia-erotica/",
       "childrenPaths": [],
       "breadcrumbs": [
@@ -4073,7 +4195,7 @@
         }
       ],
       "coverImage": "media/whatsapp-image-2026-01-25-at-8-32-39-pm-0a4c50c4.jpeg",
-      "excerpt": "Lliurament de premis del VIII Concurs de Poesia Eròtica d'Olot.",
+      "excerpt": "Diumenge 9 de març de 2025, 18:00 h · Lliurament de premis del VIII Concurs de Poesia Eròtica d'Olot a Els Catòlics.",
       "imageCount": 3,
       "videoCount": 0,
       "hasPdf": false,
@@ -4130,8 +4252,8 @@
       "path": "/copia-de-el-pes-i-la-pols/",
       "title": "El pes i la pols",
       "category": "recital",
-      "seasonLabel": "Temporada 2025–2026",
-      "parentPath": "/temporada-25-26/",
+      "seasonLabel": "Temporada 2024–2025",
+      "parentPath": "/temporada-24-25/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -4143,8 +4265,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2025–2026",
-          "path": "/temporada-25-26/"
+          "label": "Temporada 2024–2025",
+          "path": "/temporada-24-25/"
         },
         {
           "label": "El pes i la pols",
@@ -4223,7 +4345,7 @@
     },
     "/calaix-de-poetes-2025-2026/": {
       "path": "/calaix-de-poetes-2025-2026/",
-      "title": "Calaix de poetes 2025-2026",
+      "title": "Calaix de poetes 2025–2026",
       "category": "season",
       "seasonLabel": "Temporada 2025–2026",
       "parentPath": "/temporada-25-26/",
@@ -4232,6 +4354,7 @@
         "/anne-carson/",
         "/josep-pla/",
         "/miquel-marti-i-pol/",
+        "/copia-de-viii-concurs-de-poesia-erotica/",
         "/montserrat-llorens/",
         "/quan-yu-ke-pinta-bambus/",
         "/dialectrica-xarnerat/",
@@ -4251,7 +4374,7 @@
           "path": "/temporada-25-26/"
         },
         {
-          "label": "Calaix de poetes 2025-2026",
+          "label": "Calaix de poetes 2025–2026",
           "path": "/calaix-de-poetes-2025-2026/"
         }
       ],
@@ -4365,10 +4488,7 @@
       "seasonLabel": "Temporada 2025–2026",
       "parentPath": "/que-fem/",
       "childrenPaths": [
-        "/magmatica-26/",
-        "/calaix-de-poetes-2025-2026/",
-        "/copia-de-el-pes-i-la-pols/",
-        "/jordi-fornos/"
+        "/calaix-de-poetes-2025-2026/"
       ],
       "breadcrumbs": [
         {
@@ -4384,9 +4504,9 @@
           "path": "/temporada-25-26/"
         }
       ],
-      "coverImage": "media/magmatica-f11ae718.jpg",
-      "excerpt": "",
-      "imageCount": 4,
+      "coverImage": "media/dise-o-sin-t-tulo-fea8ab49.jpeg",
+      "excerpt": "Cicle estable «Calaix de Poeta» 2025–2026 a Els Catòlics d'Olot (Fernando Pessoa, Dialèctrica, Quan Yu Ke, Montserrat Llorens, Miquel Martí i Pol, Josep Pla, Anne Carson i Matsuo Bashō) i IXè Concurs de Poesia Eròtica.",
+      "imageCount": 1,
       "videoCount": 0,
       "hasPdf": false,
       "sections": [
@@ -4395,68 +4515,14 @@
           "items": [
             {
               "type": "h1",
-              "text": "Temporada 2025-2026",
+              "text": "Temporada 2025–2026",
               "links": []
-            },
-            {
-              "type": "link",
-              "text": "Magmàtica 2026",
-              "href": "/magmatica-26/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "image",
-              "src": "media/magmatica-f11ae718.jpg",
-              "fullSrc": "media/magmatica-f11ae718.jpg",
-              "alt": "Cartell Magmàtica",
-              "linkHref": null
-            },
-            {
-              "type": "h2",
-              "text": "Esdeveniments anteriors:",
-              "links": []
-            },
-            {
-              "type": "link",
-              "text": "Calaix de poetes 2025-2026",
-              "href": "/calaix-de-poetes-2025-2026/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Recital poètic Jordi fornos 16/5/25",
-              "href": "/jordi-fornos/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Recital poètic-electrònic El pes i la pols - 14/2/25",
-              "href": "/copia-de-el-pes-i-la-pols/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "image",
-              "src": "media/img-20250129-wa0006-be6de60d.jpeg",
-              "fullSrc": "media/img-20250129-wa0006-be6de60d.jpeg",
-              "alt": "",
-              "linkHref": null
             },
             {
               "type": "image",
               "src": "media/dise-o-sin-t-tulo-fea8ab49.jpeg",
               "fullSrc": "media/dise-o-sin-t-tulo-fea8ab49.jpeg",
-              "alt": "",
-              "linkHref": null
-            },
-            {
-              "type": "image",
-              "src": "media/divendres-1-7aa4736e.png",
-              "fullSrc": "media/divendres-1-7aa4736e.png",
-              "alt": "",
+              "alt": "Cartell Calaix de Poeta · Temporada 2025–2026",
               "linkHref": null
             }
           ]
@@ -4470,10 +4536,8 @@
       "seasonLabel": "Temporada 2023–2024",
       "parentPath": "/que-fem/",
       "childrenPaths": [
-        "/gioconda-belli/",
-        "/palau-i-fabre/",
-        "/jesus-una-historia-polemica2/",
-        "/ferrater/"
+        "/vii-concurs-de-poesia-erotica/",
+        "/gioconda-belli/"
       ],
       "breadcrumbs": [
         {
@@ -4489,9 +4553,9 @@
           "path": "/temporada-23-24/"
         }
       ],
-      "coverImage": "media/cartell-jes-s_page-0001-2b30ce6a.jpeg",
-      "excerpt": "",
-      "imageCount": 4,
+      "coverImage": "media/img_20230807_153133_edit_142752601745404-b6f5b5cc.jpeg",
+      "excerpt": "Recital poètic, musical i dibuixat dedicat a Gioconda Belli («Totes les revolucions d'una dona») i VII Concurs de Poesia Eròtica d'Olot al Centre Catòlic.",
+      "imageCount": 0,
       "videoCount": 0,
       "hasPdf": false,
       "sections": [
@@ -4500,71 +4564,8 @@
           "items": [
             {
               "type": "h1",
-              "text": "Temporada 23-24",
+              "text": "Temporada 2023–2024",
               "links": []
-            },
-            {
-              "type": "image",
-              "src": "media/cartell-jes-s_page-0001-2b30ce6a.jpeg",
-              "fullSrc": "media/cartell-jes-s_page-0001-2b30ce6a.jpeg",
-              "alt": "",
-              "linkHref": null
-            },
-            {
-              "type": "image",
-              "src": "media/captura-de-pantalla-de-2023-05-23-13-19--34b9b131.png",
-              "fullSrc": "media/captura-de-pantalla-de-2023-05-23-13-19--34b9b131.png",
-              "alt": "",
-              "linkHref": null
-            },
-            {
-              "type": "image",
-              "src": "media/img_20230807_153133_edit_142752601745404-b6f5b5cc.jpeg",
-              "fullSrc": "media/img_20230807_153133_edit_142752601745404-b6f5b5cc.jpeg",
-              "alt": "",
-              "linkHref": null
-            },
-            {
-              "type": "image",
-              "src": "media/cartell-palau-i-fabre-8f6daa4e.png",
-              "fullSrc": "media/cartell-palau-i-fabre-8f6daa4e.png",
-              "alt": "",
-              "linkHref": null
-            },
-            {
-              "type": "link",
-              "text": "Recital poètic Gioconda Belli 19/10/23",
-              "href": "/gioconda-belli/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Recital poètic Gioconda Belli 19/10/23",
-              "href": "/gioconda-belli/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Recital poètic Palau i Fabre - 21/6/23",
-              "href": "/palau-i-fabre/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Recital poètic Ferrater - 4/5/23",
-              "href": "/ferrater/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Lectura dramatitzada del llibre jesús, una història polèmica - 30/4/23",
-              "href": "/jesus-una-historia-polemica2/",
-              "isButton": true,
-              "external": false
             }
           ]
         }
@@ -4577,14 +4578,9 @@
       "seasonLabel": "Temporada 2021–2022",
       "parentPath": "/que-fem/",
       "childrenPaths": [
+        "/copia-de-iv-concurs-de-poesia-erotica-dolot/",
         "/hem-de-buidar-la-casa/",
         "/pinzellades-de-llibertat/",
-        "/donants-de-veu/",
-        "/poesia-a-la-fresca/",
-        "/fantasiant/",
-        "/jampo-2021/",
-        "/83e-recital-de-poesia/",
-        "/jesus-una-historia-polemica/",
         "/concentracions-dilluns/"
       ],
       "breadcrumbs": [
@@ -4601,9 +4597,9 @@
           "path": "/temporada-21-22/"
         }
       ],
-      "coverImage": "media/donants-de-veu-400x400-sense-lema-8f1a7dd7.jpeg",
-      "excerpt": "",
-      "imageCount": 6,
+      "coverImage": "media/cartell-buidar_casa-2--0-d3ef4e9e.jpeg",
+      "excerpt": "Presentació de «Pinzellades de llibertat», lectura dramatitzada d'«Hem de buidar la casa» de Sebastià Junyent, participació a les concentracions dels dilluns i V Concurs de Poesia Eròtica.",
+      "imageCount": 0,
       "videoCount": 0,
       "hasPdf": false,
       "sections": [
@@ -4612,92 +4608,8 @@
           "items": [
             {
               "type": "h1",
-              "text": "Any 2021",
+              "text": "Temporada 2021–2022",
               "links": []
-            },
-            {
-              "type": "link",
-              "text": "Lectura dramatitzada de l'obra Hem de buidar la casa 17/10/21",
-              "href": "/hem-de-buidar-la-casa/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Presentació del llibre Pinzellades de llibertat 9/10/21",
-              "href": "/pinzellades-de-llibertat/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Projecte Donants de veu. Enregistrament de poesies del IV Concurs de poesia Eròtica d'Olot 7/2021",
-              "href": "/donants-de-veu/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Poesia a la fresca 22/7/21",
-              "href": "/poesia-a-la-fresca/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Presentació del llibre jesús, una història polèmica de Lluis busquets 24/4/21",
-              "href": "/jesus-una-historia-polemica/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Concentracions dels dilluns per reclamar la llibertat dels presos i exiliats",
-              "href": "/concentracions-dilluns/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "image",
-              "src": "media/donants-de-veu-400x400-sense-lema-8f1a7dd7.jpeg",
-              "fullSrc": "media/donants-de-veu-400x400-sense-lema-8f1a7dd7.jpeg",
-              "alt": "",
-              "linkHref": null
-            },
-            {
-              "type": "image",
-              "src": "media/ra4-f46e3c78.jpeg",
-              "fullSrc": "media/ra4-f46e3c78.jpeg",
-              "alt": "",
-              "linkHref": null
-            },
-            {
-              "type": "image",
-              "src": "media/whatsapp-image-2021-07-26-at-11-44-56-1--9614f9db.jpeg",
-              "fullSrc": "media/whatsapp-image-2021-07-26-at-11-44-56-1--9614f9db.jpeg",
-              "alt": "",
-              "linkHref": null
-            },
-            {
-              "type": "image",
-              "src": "media/244942573_3031875153714004_2269136753437-8ef7e222.jpeg",
-              "fullSrc": "media/244942573_3031875153714004_2269136753437-8ef7e222.jpeg",
-              "alt": "",
-              "linkHref": null
-            },
-            {
-              "type": "image",
-              "src": "media/cartell-buidar_casa-2--0-d3ef4e9e.jpeg",
-              "fullSrc": "media/cartell-buidar_casa-2--0-d3ef4e9e.jpeg",
-              "alt": "",
-              "linkHref": null
-            },
-            {
-              "type": "image",
-              "src": "media/ra2-1586ce8b.jpeg",
-              "fullSrc": "media/ra2-1586ce8b.jpeg",
-              "alt": "",
-              "linkHref": null
             }
           ]
         }
@@ -4709,7 +4621,11 @@
       "category": "season",
       "seasonLabel": "Temporada 2017–2018",
       "parentPath": "/que-fem/",
-      "childrenPaths": [],
+      "childrenPaths": [
+        "/i-concurs-de-poesia-erotica-dolot/",
+        "/poema-de-nadal-2017/",
+        "/una-parella-oberta/"
+      ],
       "breadcrumbs": [
         {
           "label": "Inici",
@@ -4724,9 +4640,9 @@
           "path": "/temporada-17-18/"
         }
       ],
-      "coverImage": "media/llibret-nadal-als-cat-lics---novembre-20-05dfdcac.jpeg",
-      "excerpt": "",
-      "imageCount": 1,
+      "coverImage": "media/conte-de-nadal-2017.jpeg",
+      "excerpt": "Lectura dramatitzada d'«Una parella oberta» de Dario Fo, representació de «Conte de Nadal» de Charles Dickens a Els Catòlics i naixement del I Concurs de Poesia Eròtica d'Olot.",
+      "imageCount": 0,
       "videoCount": 0,
       "hasPdf": false,
       "sections": [
@@ -4735,22 +4651,8 @@
           "items": [
             {
               "type": "h1",
-              "text": "Any 2019",
+              "text": "Temporada 2017–2018",
               "links": []
-            },
-            {
-              "type": "image",
-              "src": "media/llibret-nadal-als-cat-lics---novembre-20-05dfdcac.jpeg",
-              "fullSrc": "media/llibret-nadal-als-cat-lics---novembre-20-05dfdcac.jpeg",
-              "alt": "",
-              "linkHref": null
-            },
-            {
-              "type": "link",
-              "text": "Poema de Nadal 2019 21/12/19",
-              "href": "/poema-de-nadal-2019/",
-              "isButton": true,
-              "external": false
             }
           ]
         }
@@ -4763,11 +4665,8 @@
       "seasonLabel": "Temporada 2019–2020",
       "parentPath": "/que-fem/",
       "childrenPaths": [
-        "/poema-de-nadal-2019/",
-        "/contes-de-nadal/",
-        "/iv-recital-de-poesia-dolot/",
-        "/mirall-ustori/",
-        "/25-anys-dantologia-poetica/"
+        "/copia-de-ii-concurs-de-poesia-erotica-dolot/",
+        "/poema-de-nadal-2019/"
       ],
       "breadcrumbs": [
         {
@@ -4784,7 +4683,7 @@
         }
       ],
       "coverImage": "media/poema-f6ad789b.png",
-      "excerpt": "",
+      "excerpt": "Recuperació del «Poema de Nadal» de Josep Maria de Sagarra a Els Catòlics i Sant Joan les Fonts, i celebració del III Concurs de Poesia Eròtica d'Olot a El Torín.",
       "imageCount": 0,
       "videoCount": 0,
       "hasPdf": false,
@@ -4794,216 +4693,8 @@
           "items": [
             {
               "type": "h1",
-              "text": "Any 2020",
+              "text": "Temporada 2019–2020",
               "links": []
-            },
-            {
-              "type": "link",
-              "text": "Contes de nadal d'ahir i d'avui 13/12/20",
-              "href": "/contes-de-nadal/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "IV Recital de poèsia d'Olot 3/10/20",
-              "href": "/iv-recital-de-poesia-dolot/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Presentació del llibre Mirall Ustori de Lluís Busquets 19/9/20",
-              "href": "/mirall-ustori/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "25 Anys d'antologia poètica 4/9/20",
-              "href": "/25-anys-dantologia-poetica/",
-              "isButton": true,
-              "external": false
-            }
-          ]
-        }
-      ]
-    },
-    "/any-2017/": {
-      "path": "/any-2017/",
-      "title": "Temporada 2013–2014",
-      "category": "season",
-      "seasonLabel": "Temporada 2013–2014",
-      "parentPath": "/que-fem/",
-      "childrenPaths": [
-        "/rosa-vilanova/",
-        "/encara-les-paraules/",
-        "/a-porta-tancada/",
-        "/poema-de-nadal-20142/",
-        "/una-parella-oberta/"
-      ],
-      "breadcrumbs": [
-        {
-          "label": "Inici",
-          "path": "/"
-        },
-        {
-          "label": "Què fem",
-          "path": "/que-fem/"
-        },
-        {
-          "label": "Temporada 2013–2014",
-          "path": "/any-2017/"
-        }
-      ],
-      "coverImage": "media/rosavilanova-2d5da1a7.jpg",
-      "excerpt": "",
-      "imageCount": 0,
-      "videoCount": 0,
-      "hasPdf": false,
-      "sections": [
-        {
-          "bgImages": [],
-          "items": [
-            {
-              "type": "h1",
-              "text": "Any 2017",
-              "links": []
-            },
-            {
-              "type": "link",
-              "text": "Lectura dramatitzada de l'obra Una parella oberta",
-              "href": "/una-parella-oberta/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Rosa Vilanova",
-              "href": "/rosa-vilanova/",
-              "isButton": true,
-              "external": false
-            }
-          ]
-        }
-      ]
-    },
-    "/copia-de-any-2017/": {
-      "path": "/copia-de-any-2017/",
-      "title": "Any 2014",
-      "category": "season",
-      "seasonLabel": "Temporada 2013–2014",
-      "parentPath": "/una-parella-oberta/",
-      "childrenPaths": [
-        "/any-2013/"
-      ],
-      "breadcrumbs": [
-        {
-          "label": "Inici",
-          "path": "/"
-        },
-        {
-          "label": "Què fem",
-          "path": "/que-fem/"
-        },
-        {
-          "label": "Temporada 2013–2014",
-          "path": "/any-2017/"
-        },
-        {
-          "label": "Una parella oberta",
-          "path": "/una-parella-oberta/"
-        },
-        {
-          "label": "Any 2014",
-          "path": "/copia-de-any-2017/"
-        }
-      ],
-      "coverImage": null,
-      "excerpt": "",
-      "imageCount": 0,
-      "videoCount": 0,
-      "hasPdf": false,
-      "sections": [
-        {
-          "bgImages": [],
-          "items": [
-            {
-              "type": "h1",
-              "text": "Any 2014",
-              "links": []
-            },
-            {
-              "type": "link",
-              "text": "Poema de nadal 2014 30/12/14",
-              "href": "/poema-de-nadal-20142/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Encara les paraules 8/8/2014",
-              "href": "/encara-les-paraules/",
-              "isButton": true,
-              "external": false
-            }
-          ]
-        }
-      ]
-    },
-    "/any-2013/": {
-      "path": "/any-2013/",
-      "title": "Any 2013",
-      "category": "season",
-      "seasonLabel": "Temporada 2013–2014",
-      "parentPath": "/copia-de-any-2017/",
-      "childrenPaths": [],
-      "breadcrumbs": [
-        {
-          "label": "Inici",
-          "path": "/"
-        },
-        {
-          "label": "Què fem",
-          "path": "/que-fem/"
-        },
-        {
-          "label": "Temporada 2013–2014",
-          "path": "/any-2017/"
-        },
-        {
-          "label": "Una parella oberta",
-          "path": "/una-parella-oberta/"
-        },
-        {
-          "label": "Any 2014",
-          "path": "/copia-de-any-2017/"
-        },
-        {
-          "label": "Any 2013",
-          "path": "/any-2013/"
-        }
-      ],
-      "coverImage": null,
-      "excerpt": "",
-      "imageCount": 0,
-      "videoCount": 0,
-      "hasPdf": false,
-      "sections": [
-        {
-          "bgImages": [],
-          "items": [
-            {
-              "type": "h1",
-              "text": "Any 2013",
-              "links": []
-            },
-            {
-              "type": "link",
-              "text": "Lectura dramatitzada de l'obra A Porta Tancada 27/9/2013",
-              "href": "/a-porta-tancada/",
-              "isButton": true,
-              "external": false
             }
           ]
         }
@@ -5013,7 +4704,7 @@
       "path": "/copia-de-viii-concurs-de-poesia-erotica/",
       "title": "IXè Concurs de Poesia Eròtica d'Olot",
       "category": "concurs-edition",
-      "seasonLabel": "Concurs de Poesia Eròtica",
+      "seasonLabel": "Concurs Eròtica · Temporada 2025–2026",
       "parentPath": "/concurs-de-poesia-erotica/",
       "childrenPaths": [],
       "breadcrumbs": [
@@ -5102,8 +4793,8 @@
       "path": "/rosa-vilanova/",
       "title": "Rosa Vilanova",
       "category": "recital",
-      "seasonLabel": "Temporada 2013–2014",
-      "parentPath": "/any-2017/",
+      "seasonLabel": "Temporada 2016–2017",
+      "parentPath": "/temporada-16-17/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -5115,8 +4806,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2013–2014",
-          "path": "/any-2017/"
+          "label": "Temporada 2016–2017",
+          "path": "/temporada-16-17/"
         },
         {
           "label": "Rosa Vilanova",
@@ -5124,7 +4815,7 @@
         }
       ],
       "coverImage": "media/rosavilanova-2d5da1a7.jpg",
-      "excerpt": "",
+      "excerpt": "Divendres 31 de març de 2017, 21:00 h · Escola Municipal de Música d'Olot. Amb la col·laboració especial de Tàlia Bel i presentació de Santi Jou.",
       "imageCount": 2,
       "videoCount": 1,
       "hasPdf": false,
@@ -5138,17 +4829,22 @@
               "links": []
             },
             {
+              "type": "p",
+              "text": "Divendres 31 de març de 2017, 21:00 h · Escola Municipal de Música d'Olot. Presentació a càrrec de Rapsòdia Veus Literàries amb Santi Jou, la col·laboració especial de Tàlia Bel i la participació de l'Associació de Dones Alba d'Olot.",
+              "links": []
+            },
+            {
               "type": "image",
               "src": "media/rosavilanova-2d5da1a7.jpg",
               "fullSrc": "media/rosavilanova-2d5da1a7.jpg",
-              "alt": "Cartell Rapsodia Veus Literàries Temporada 2025-2026",
+              "alt": "Cartell La trajectòria artística de Rosa Vilanova (31 de març de 2017)",
               "linkHref": null
             },
             {
               "type": "image",
               "src": "media/3---20170329_204646-4616f7d0.jpg",
               "fullSrc": "media/3---20170329_204646-4616f7d0.jpg",
-              "alt": "Cartell Rapsodia Veus Literàries Temporada 2025-2026",
+              "alt": "Acte amb Rosa Vilanova i Tàlia Bel a l'Escola Municipal de Música d'Olot (març 2017)",
               "linkHref": null
             },
             {
@@ -5187,7 +4883,7 @@
           "path": "/temporada-25-26/"
         },
         {
-          "label": "Calaix de poetes 2025-2026",
+          "label": "Calaix de poetes 2025–2026",
           "path": "/calaix-de-poetes-2025-2026/"
         },
         {
@@ -5365,7 +5061,7 @@
           "path": "/temporada-25-26/"
         },
         {
-          "label": "Calaix de poetes 2025-2026",
+          "label": "Calaix de poetes 2025–2026",
           "path": "/calaix-de-poetes-2025-2026/"
         },
         {
@@ -5495,61 +5191,6 @@
       "category": "season",
       "seasonLabel": "Temporada 2015–2016",
       "parentPath": "/que-fem/",
-      "childrenPaths": [
-        "/fragancies-a-olot/"
-      ],
-      "breadcrumbs": [
-        {
-          "label": "Inici",
-          "path": "/"
-        },
-        {
-          "label": "Què fem",
-          "path": "/que-fem/"
-        },
-        {
-          "label": "Temporada 2015–2016",
-          "path": "/temporada-15-16/"
-        }
-      ],
-      "coverImage": "media/fragancies-e003c62e.jpg",
-      "excerpt": "",
-      "imageCount": 1,
-      "videoCount": 0,
-      "hasPdf": false,
-      "sections": [
-        {
-          "bgImages": [],
-          "items": [
-            {
-              "type": "h1",
-              "text": "Any 2018",
-              "links": []
-            },
-            {
-              "type": "image",
-              "src": "media/fragancies-e003c62e.jpg",
-              "fullSrc": "media/fragancies-e003c62e.jpg",
-              "alt": "",
-              "linkHref": null
-            },
-            {
-              "type": "link",
-              "text": "Fragàncies - 2018 20/10/18",
-              "href": "/fragancies-a-olot/",
-              "isButton": true,
-              "external": false
-            }
-          ]
-        }
-      ]
-    },
-    "/fragancies-a-olot/": {
-      "path": "/fragancies-a-olot/",
-      "title": "Fragàncies a Olot",
-      "category": "recital",
-      "seasonLabel": "Temporada 2015–2016",
-      "parentPath": "/temporada-15-16/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -5563,6 +5204,50 @@
         {
           "label": "Temporada 2015–2016",
           "path": "/temporada-15-16/"
+        }
+      ],
+      "coverImage": null,
+      "excerpt": "Temporada en procés de digitalització a l'arxiu de Rapsòdia Veus Literàries.",
+      "imageCount": 0,
+      "videoCount": 0,
+      "hasPdf": false,
+      "sections": [
+        {
+          "bgImages": [],
+          "items": [
+            {
+              "type": "h1",
+              "text": "Temporada 2015–2016",
+              "links": []
+            },
+            {
+              "type": "p",
+              "text": "Els recitals i activitats d'aquesta temporada es troben actualment en procés de recopilació documental. Pots consultar la resta de temporades al repertori general o la crònica fundacional a l'Arxiu Històric.",
+              "links": []
+            }
+          ]
+        }
+      ]
+    },
+    "/fragancies-a-olot/": {
+      "path": "/fragancies-a-olot/",
+      "title": "Fragàncies a Olot",
+      "category": "recital",
+      "seasonLabel": "Temporada 2018–2019",
+      "parentPath": "/temporada-18-19/",
+      "childrenPaths": [],
+      "breadcrumbs": [
+        {
+          "label": "Inici",
+          "path": "/"
+        },
+        {
+          "label": "Què fem",
+          "path": "/que-fem/"
+        },
+        {
+          "label": "Temporada 2018–2019",
+          "path": "/temporada-18-19/"
         },
         {
           "label": "Fragàncies a Olot",
@@ -5692,8 +5377,8 @@
             },
             {
               "type": "link",
-              "text": "descargar el video aquí",
-              "href": "https://fotos.rapsodiaveusliteraries.com/imatges/annecarson.mp4",
+              "text": "descarregar el vídeo aquí",
+              "href": "https://fotos.rapsodiaveusliteraries.com/videos/fraga%CC%80ncies.mp4",
               "isButton": false,
               "external": true
             }
@@ -5722,7 +5407,7 @@
           "path": "/temporada-25-26/"
         },
         {
-          "label": "Calaix de poetes 2025-2026",
+          "label": "Calaix de poetes 2025–2026",
           "path": "/calaix-de-poetes-2025-2026/"
         },
         {
@@ -5828,7 +5513,7 @@
       "path": "/x-concurs-de-poesia-erotica/",
       "title": "Xè Concurs de Poesia Eròtica d'Olot",
       "category": "concurs-edition",
-      "seasonLabel": "Concurs de Poesia Eròtica",
+      "seasonLabel": "Concurs Eròtica · Temporada 2026–2027",
       "parentPath": "/concurs-de-poesia-erotica/",
       "childrenPaths": [],
       "breadcrumbs": [
@@ -5846,7 +5531,7 @@
         }
       ],
       "coverImage": null,
-      "excerpt": "Si no es visualitza el PDF, obre'l o descarrega'l aquí .",
+      "excerpt": "14 de febrer de 2027 · 10a edició del Concurs de Poesia Eròtica d'Olot al Centre «Els Catòlics». Consulta i descarrega les bases oficials en PDF.",
       "imageCount": 0,
       "videoCount": 0,
       "hasPdf": true,
@@ -5888,8 +5573,8 @@
       "path": "/magmatica-26/",
       "title": "Magmàtica 2026",
       "category": "recital",
-      "seasonLabel": "Temporada 2025–2026",
-      "parentPath": "/temporada-25-26/",
+      "seasonLabel": "Temporada 2026–2027",
+      "parentPath": "/temporada-26-27/",
       "childrenPaths": [],
       "breadcrumbs": [
         {
@@ -5901,8 +5586,8 @@
           "path": "/que-fem/"
         },
         {
-          "label": "Temporada 2025–2026",
-          "path": "/temporada-25-26/"
+          "label": "Temporada 2026–2027",
+          "path": "/temporada-26-27/"
         },
         {
           "label": "Magmàtica 2026",
@@ -6009,8 +5694,10 @@
       "seasonLabel": "Temporada 2026–2027",
       "parentPath": "/que-fem/",
       "childrenPaths": [
+        "/x-concurs-de-poesia-erotica/",
         "/philippe-jaccottet2/",
-        "/poesia-a-laltre-extrem/"
+        "/poesia-a-laltre-extrem/",
+        "/magmatica-26/"
       ],
       "breadcrumbs": [
         {
@@ -6026,8 +5713,8 @@
           "path": "/temporada-26-27/"
         }
       ],
-      "coverImage": "media/poesia_extrem-41984b4f.jpg",
-      "excerpt": "",
+      "coverImage": "media/programaci-calaix-de-poeta-2026-2027-474e4fed.jpg",
+      "excerpt": "Programació del cicle Calaix de Poeta 2026–2027, col·laboració inaugural amb el festival Magmàtica (Mercè Bayona), recitals poètics i Xè Concurs de Poesia Eròtica d'Olot.",
       "imageCount": 1,
       "videoCount": 0,
       "hasPdf": false,
@@ -6037,45 +5724,14 @@
           "items": [
             {
               "type": "h1",
-              "text": "Temporada 2026-2027",
+              "text": "Temporada 2026–2027",
               "links": []
-            },
-            {
-              "type": "p",
-              "text": "Propers esdeveniments:",
-              "links": []
-            },
-            {
-              "type": "link",
-              "text": "Xè Concurs de Poesia Eròtica 14/2/27",
-              "href": "/x-concurs-de-poesia-erotica/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "p",
-              "text": "Esdeveniments anteriors:",
-              "links": []
-            },
-            {
-              "type": "link",
-              "text": "Philippe Jaccottet 11/12/26",
-              "href": "/philippe-jaccottet2/",
-              "isButton": true,
-              "external": false
-            },
-            {
-              "type": "link",
-              "text": "Poesia a l'altre extrem 16/10/26",
-              "href": "/poesia-a-laltre-extrem/",
-              "isButton": true,
-              "external": false
             },
             {
               "type": "image",
-              "src": "media/poesia_extrem-41984b4f.jpg",
-              "fullSrc": "media/poesia_extrem-41984b4f.jpg",
-              "alt": "",
+              "src": "media/programaci-calaix-de-poeta-2026-2027-474e4fed.jpg",
+              "fullSrc": "media/programaci-calaix-de-poeta-2026-2027-474e4fed.jpg",
+              "alt": "Cartell de la programació Calaix de Poeta 2026–2027",
               "linkHref": null
             }
           ]
@@ -6171,49 +5827,6 @@
               "fullSrc": "media/imatge_poesia_a_laltre_extrem-b57faa06.jpg",
               "alt": "",
               "linkHref": null
-            }
-          ]
-        }
-      ]
-    },
-    "/philippe-jaccottet/": {
-      "path": "/philippe-jaccottet/",
-      "title": "Philippe Jaccottet (Esborrany)",
-      "category": "recital",
-      "seasonLabel": "Temporada 2026–2027",
-      "parentPath": null,
-      "childrenPaths": [],
-      "breadcrumbs": [
-        {
-          "label": "Inici",
-          "path": "/"
-        },
-        {
-          "label": "Què fem",
-          "path": "/que-fem/"
-        },
-        {
-          "label": "Temporada 2026–2027",
-          "path": "/temporada-26-27/"
-        },
-        {
-          "label": "Philippe Jaccottet",
-          "path": "/philippe-jaccottet/"
-        }
-      ],
-      "coverImage": null,
-      "excerpt": "",
-      "imageCount": 0,
-      "videoCount": 0,
-      "hasPdf": false,
-      "sections": [
-        {
-          "bgImages": [],
-          "items": [
-            {
-              "type": "h1",
-              "text": "Philippe Jaccottet",
-              "links": []
             }
           ]
         }
@@ -6328,6 +5941,388 @@
             {
               "type": "p",
               "text": "IMATGES DE L'ESDEVENIMENT:",
+              "links": []
+            }
+          ]
+        }
+      ]
+    },
+    "/poema-de-nadal-2017/": {
+      "path": "/poema-de-nadal-2017/",
+      "title": "Conte de Nadal (2017)",
+      "category": "recital",
+      "seasonLabel": "Temporada 2017–2018",
+      "parentPath": "/temporada-17-18/",
+      "childrenPaths": [],
+      "breadcrumbs": [
+        {
+          "label": "Inici",
+          "path": "/"
+        },
+        {
+          "label": "Què fem",
+          "path": "/que-fem/"
+        },
+        {
+          "label": "Temporada 2017–2018",
+          "path": "/temporada-17-18/"
+        },
+        {
+          "label": "Conte de Nadal (2017)",
+          "path": "/poema-de-nadal-2017/"
+        }
+      ],
+      "coverImage": "media/conte-de-nadal-2017.jpeg",
+      "excerpt": "29 de desembre de 2017, 19:00 h · Centre «Els Catòlics» d'Olot. Adaptació de l'obra de Charles Dickens sota la direcció de Santi Jou i música d'Agustí Pedrico.",
+      "imageCount": 1,
+      "videoCount": 0,
+      "hasPdf": false,
+      "sections": [
+        {
+          "bgImages": [],
+          "items": [
+            {
+              "type": "h1",
+              "text": "Conte de Nadal",
+              "links": []
+            },
+            {
+              "type": "p",
+              "text": "Divendres 29 de desembre de 2017, 19:00 h · Centre «Els Catòlics» d'Olot",
+              "links": []
+            },
+            {
+              "type": "image",
+              "src": "media/conte-de-nadal-2017.jpeg",
+              "fullSrc": "media/conte-de-nadal-2017.jpeg",
+              "alt": "Cartell Conte de Nadal de Charles Dickens · Rapsòdia Veus Literàries (29 de desembre de 2017)",
+              "linkHref": null
+            },
+            {
+              "type": "p",
+              "text": "Rapsòdia Veus Literàries presenta l'adaptació de «Conte de Nadal», de Charles Dickens, amb adaptació i direcció de Santi Jou i música d'Agustí Pedrico.",
+              "links": []
+            },
+            {
+              "type": "p",
+              "text": "INTÈRPRETS:",
+              "links": []
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Carrie Dorca",
+                "Eli Godori",
+                "Toni Golet",
+                "Lola Picazo",
+                "Magda Ripoll",
+                "Anna Maria Vila",
+                "Quim Vilalta"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "/temporada-24-25/": {
+      "path": "/temporada-24-25/",
+      "title": "Temporada 2024–2025",
+      "category": "season",
+      "seasonLabel": "Temporada 2024–2025",
+      "parentPath": "/que-fem/",
+      "childrenPaths": [
+        "/jordi-fornos/",
+        "/viii-concurs-de-poesia-erotica/",
+        "/copia-de-el-pes-i-la-pols/"
+      ],
+      "breadcrumbs": [
+        {
+          "label": "Inici",
+          "path": "/"
+        },
+        {
+          "label": "Què fem",
+          "path": "/que-fem/"
+        },
+        {
+          "label": "Temporada 2024–2025",
+          "path": "/temporada-24-25/"
+        }
+      ],
+      "coverImage": "media/divendres-1-7aa4736e.png",
+      "excerpt": "Recital poètic i electrònic «El pes i la pols» amb Gisela Arimany, VIII Concurs de Poesia Eròtica d'Olot i espectacle «Theatrum mundi» de Jordi Fornos amb Laia Garcia i Tubert.",
+      "imageCount": 0,
+      "videoCount": 0,
+      "hasPdf": false,
+      "sections": [
+        {
+          "bgImages": [],
+          "items": [
+            {
+              "type": "h1",
+              "text": "Temporada 2024–2025",
+              "links": []
+            }
+          ]
+        }
+      ]
+    },
+    "/temporada-22-23/": {
+      "path": "/temporada-22-23/",
+      "title": "Temporada 2022–2023",
+      "category": "season",
+      "seasonLabel": "Temporada 2022–2023",
+      "parentPath": "/que-fem/",
+      "childrenPaths": [
+        "/palau-i-fabre/",
+        "/ferrater/",
+        "/jesus-una-historia-polemica2/",
+        "/copia-de-v-concurs-de-poesia-erotica-dolot/"
+      ],
+      "breadcrumbs": [
+        {
+          "label": "Inici",
+          "path": "/"
+        },
+        {
+          "label": "Què fem",
+          "path": "/que-fem/"
+        },
+        {
+          "label": "Temporada 2022–2023",
+          "path": "/temporada-22-23/"
+        }
+      ],
+      "coverImage": "media/cartell-palau-i-fabre-8f6daa4e.png",
+      "excerpt": "VI Concurs de Poesia Eròtica d'Olot, lectura dramatitzada de «Jesús, una història polèmica» i recitals dedicats a Gabriel Ferrater i Josep Palau i Fabre al Teatre Pere Serrat.",
+      "imageCount": 0,
+      "videoCount": 0,
+      "hasPdf": false,
+      "sections": [
+        {
+          "bgImages": [],
+          "items": [
+            {
+              "type": "h1",
+              "text": "Temporada 2022–2023",
+              "links": []
+            }
+          ]
+        }
+      ]
+    },
+    "/temporada-20-21/": {
+      "path": "/temporada-20-21/",
+      "title": "Temporada 2020–2021",
+      "category": "season",
+      "seasonLabel": "Temporada 2020–2021",
+      "parentPath": "/que-fem/",
+      "childrenPaths": [
+        "/poesia-a-la-fresca/",
+        "/fantasiant/",
+        "/jampo-2021/",
+        "/donants-de-veu/",
+        "/copia-de-iii-concurs-de-poesia-erotica-dolot/",
+        "/83e-recital-de-poesia/",
+        "/jesus-una-historia-polemica/",
+        "/contes-de-nadal/",
+        "/iv-recital-de-poesia-dolot/",
+        "/mirall-ustori/",
+        "/25-anys-dantologia-poetica/"
+      ],
+      "breadcrumbs": [
+        {
+          "label": "Inici",
+          "path": "/"
+        },
+        {
+          "label": "Què fem",
+          "path": "/que-fem/"
+        },
+        {
+          "label": "Temporada 2020–2021",
+          "path": "/temporada-20-21/"
+        }
+      ],
+      "coverImage": "media/cartellcontesnadal-da7e58f7.jpeg",
+      "excerpt": "Onze actes documentats entre setembre de 2020 i juliol de 2021: presentacions literàries, IV Recital de Poesia d'Olot, Contes de Nadal, IV Concurs Eròtica, Jampo 2021, Donants de veu i Poesia a la fresca.",
+      "imageCount": 0,
+      "videoCount": 0,
+      "hasPdf": false,
+      "sections": [
+        {
+          "bgImages": [],
+          "items": [
+            {
+              "type": "h1",
+              "text": "Temporada 2020–2021",
+              "links": []
+            }
+          ]
+        }
+      ]
+    },
+    "/temporada-18-19/": {
+      "path": "/temporada-18-19/",
+      "title": "Temporada 2018–2019",
+      "category": "season",
+      "seasonLabel": "Temporada 2018–2019",
+      "parentPath": "/que-fem/",
+      "childrenPaths": [
+        "/copia-de-i-concurs-de-poesia-erotica-dolot/",
+        "/fragancies-a-olot/"
+      ],
+      "breadcrumbs": [
+        {
+          "label": "Inici",
+          "path": "/"
+        },
+        {
+          "label": "Què fem",
+          "path": "/que-fem/"
+        },
+        {
+          "label": "Temporada 2018–2019",
+          "path": "/temporada-18-19/"
+        }
+      ],
+      "coverImage": "media/fragancies-e003c62e.jpg",
+      "excerpt": "Presentació del poemari eròtic «Fragàncies» al Cafè Art Fontanella XII i celebració del II Concurs de Poesia Eròtica d'Olot a la sala El Torín.",
+      "imageCount": 0,
+      "videoCount": 0,
+      "hasPdf": false,
+      "sections": [
+        {
+          "bgImages": [],
+          "items": [
+            {
+              "type": "h1",
+              "text": "Temporada 2018–2019",
+              "links": []
+            }
+          ]
+        }
+      ]
+    },
+    "/temporada-16-17/": {
+      "path": "/temporada-16-17/",
+      "title": "Temporada 2016–2017",
+      "category": "season",
+      "seasonLabel": "Temporada 2016–2017",
+      "parentPath": "/que-fem/",
+      "childrenPaths": [
+        "/rosa-vilanova/"
+      ],
+      "breadcrumbs": [
+        {
+          "label": "Inici",
+          "path": "/"
+        },
+        {
+          "label": "Què fem",
+          "path": "/que-fem/"
+        },
+        {
+          "label": "Temporada 2016–2017",
+          "path": "/temporada-16-17/"
+        }
+      ],
+      "coverImage": "media/rosavilanova-2d5da1a7.jpg",
+      "excerpt": "Homenatge i recorregut per la trajectòria artística de Rosa Vilanova a l'Escola Municipal de Música d'Olot, amb Tàlia Bel i l'Associació de Dones Alba.",
+      "imageCount": 0,
+      "videoCount": 0,
+      "hasPdf": false,
+      "sections": [
+        {
+          "bgImages": [],
+          "items": [
+            {
+              "type": "h1",
+              "text": "Temporada 2016–2017",
+              "links": []
+            }
+          ]
+        }
+      ]
+    },
+    "/temporada-14-15/": {
+      "path": "/temporada-14-15/",
+      "title": "Temporada 2014–2015",
+      "category": "season",
+      "seasonLabel": "Temporada 2014–2015",
+      "parentPath": "/que-fem/",
+      "childrenPaths": [
+        "/poema-de-nadal-20142/"
+      ],
+      "breadcrumbs": [
+        {
+          "label": "Inici",
+          "path": "/"
+        },
+        {
+          "label": "Què fem",
+          "path": "/que-fem/"
+        },
+        {
+          "label": "Temporada 2014–2015",
+          "path": "/temporada-14-15/"
+        }
+      ],
+      "coverImage": "media/cartell-del-poema-de-nadal-2-c771b091.jpeg",
+      "excerpt": "Recital del «Poema de Nadal» a la Biblioteca Marià Vayreda d'Olot el 30 de desembre de 2014.",
+      "imageCount": 0,
+      "videoCount": 0,
+      "hasPdf": false,
+      "sections": [
+        {
+          "bgImages": [],
+          "items": [
+            {
+              "type": "h1",
+              "text": "Temporada 2014–2015",
+              "links": []
+            }
+          ]
+        }
+      ]
+    },
+    "/temporada-13-14/": {
+      "path": "/temporada-13-14/",
+      "title": "Temporada 2013–2014",
+      "category": "season",
+      "seasonLabel": "Temporada 2013–2014",
+      "parentPath": "/que-fem/",
+      "childrenPaths": [
+        "/encara-les-paraules/",
+        "/a-porta-tancada/"
+      ],
+      "breadcrumbs": [
+        {
+          "label": "Inici",
+          "path": "/"
+        },
+        {
+          "label": "Què fem",
+          "path": "/que-fem/"
+        },
+        {
+          "label": "Temporada 2013–2014",
+          "path": "/temporada-13-14/"
+        }
+      ],
+      "coverImage": null,
+      "excerpt": "Lectura dramatitzada d'«A Porta Tancada» de Jean-Paul Sartre al Teatre Principal i espectacle estiuenc «Encara les paraules» (Any Joan Vinyoli) al Pati de l'Hospici.",
+      "imageCount": 0,
+      "videoCount": 0,
+      "hasPdf": false,
+      "sections": [
+        {
+          "bgImages": [],
+          "items": [
+            {
+              "type": "h1",
+              "text": "Temporada 2013–2014",
               "links": []
             }
           ]

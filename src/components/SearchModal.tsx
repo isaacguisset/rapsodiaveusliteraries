@@ -2,7 +2,12 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowUpRight, Search, X } from 'lucide-react';
-import { searchPages, getSeasons, getConcursEditions } from '../lib/site';
+import {
+  searchPages,
+  getSeasons,
+  getConcursEditions,
+  siteData,
+} from '../lib/site';
 import { EDITORIAL_EASE } from './MotionPrimitives';
 
 interface SearchModalProps {
@@ -86,7 +91,7 @@ export function SearchModal({ open, onClose }: SearchModalProps) {
               {query.trim() === '' ? (
                 <div>
                   <p className="mb-3 font-mono-archival text-[11px] tracking-widest text-[#847C70] uppercase">
-                    Accessos destacats · 65 pàgines indexades
+                    Accessos destacats · {Object.keys(siteData.pages).length} pàgines indexades
                   </p>
                   <div className="divide-y divide-[#E4DCCD]">
                     {quickLinks.map((item) => (

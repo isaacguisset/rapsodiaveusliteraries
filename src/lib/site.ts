@@ -82,10 +82,12 @@ export function getRecursiveChildren(path: string): PageData[] {
   const page = getPage(path);
   if (!page) return [];
   const results: PageData[] = [];
+  const seen = new Set<string>();
   const visit = (paths: string[]) => {
     for (const p of paths) {
       const child = siteData.pages[p];
-      if (child) {
+      if (child && !seen.has(child.path)) {
+        seen.add(child.path);
         results.push(child);
         if (child.childrenPaths.length > 0) {
           visit(child.childrenPaths);
@@ -95,6 +97,12 @@ export function getRecursiveChildren(path: string): PageData[] {
   };
   visit(page.childrenPaths);
   return results;
+}
+
+export function getSeasonActs(seasonPath: string): PageData[] {
+  return getRecursiveChildren(seasonPath).filter(
+    (p) => p.category !== 'season'
+  );
 }
 
 export function getSiblingNavigation(page: PageData): {

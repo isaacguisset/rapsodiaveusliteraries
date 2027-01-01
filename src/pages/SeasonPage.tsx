@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Film, Image as ImageIcon } from 'lucide-react';
 import type { PageData } from '../types/site';
-import { getPage, getSiblingNavigation } from '../lib/site';
+import { getPage, getSeasonActs, getSiblingNavigation } from '../lib/site';
 import {
   EditorialReveal,
   InkRule,
@@ -11,17 +11,23 @@ import {
 import { RichContent } from '../components/RichContent';
 
 export function SeasonPage({ page }: { page: PageData }) {
-  const children = useMemo(
+  const children = useMemo(() => getSeasonActs(page.path), [page.path]);
+
+  const subCycles = useMemo(
     () =>
       page.childrenPaths
         .map((p) => getPage(p))
-        .filter((x): x is PageData => Boolean(x)),
+        .filter((x): x is PageData => x !== null && x.category === 'season'),
     [page.childrenPaths]
   );
 
   const skipLinkPaths = useMemo(
-    () => new Set(page.childrenPaths),
-    [page.childrenPaths]
+    () =>
+      new Set([
+        ...page.childrenPaths,
+        ...children.map((c) => c.path),
+      ]),
+    [page.childrenPaths, children]
   );
 
   const { prev, next } = useMemo(() => getSiblingNavigation(page), [page]);
@@ -56,11 +62,27 @@ export function SeasonPage({ page }: { page: PageData }) {
           <h1 className="font-display text-5xl leading-[0.95] text-[#161412] sm:text-7xl">
             <EditorialReveal>{page.title}</EditorialReveal>
           </h1>
-          <div className="mt-3 font-mono-archival text-xs tracking-wider text-[#585249] uppercase">
-            {children.length > 0
-              ? `${children.length} ${children.length === 1 ? 'acte documentat' : 'actes documentats'}`
-              : 'Arxiu de temporada'}
+          <div className="mt-3 flex flex-wrap items-center gap-3 font-mono-archival text-xs tracking-wider text-[#585249] uppercase">
+            <span>
+              {children.length > 0
+                ? `${children.length} ${children.length === 1 ? 'acte documentat' : 'actes documentats'}`
+                : 'Arxiu de temporada'}
+            </span>
+            {subCycles.map((sc) => (
+              <Link
+                key={sc.path}
+                to={sc.path}
+                className="border border-[#8C2D1F] px-2.5 py-0.5 text-[11px] text-[#8C2D1F] transition-colors hover:bg-[#8C2D1F] hover:text-[#F4EFE6]"
+              >
+                {sc.title} →
+              </Link>
+            ))}
           </div>
+          {page.excerpt && (
+            <p className="mt-4 max-w-2xl font-serif-editorial text-base leading-relaxed text-[#585249]">
+              {page.excerpt}
+            </p>
+          )}
         </div>
         <Link
           to="/que-fem/"

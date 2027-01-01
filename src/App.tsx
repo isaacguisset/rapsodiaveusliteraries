@@ -103,6 +103,38 @@ function AnimatedRoutes() {
         <Route path="/home/" element={<Navigate to="/" replace />} />
         <Route path="/contact" element={<Navigate to="/sobre-mi/" replace />} />
         <Route path="/contact/" element={<Navigate to="/sobre-mi/" replace />} />
+        <Route
+          path="/any-2017"
+          element={<Navigate to="/temporada-13-14/" replace />}
+        />
+        <Route
+          path="/any-2017/"
+          element={<Navigate to="/temporada-13-14/" replace />}
+        />
+        <Route
+          path="/any-2013"
+          element={<Navigate to="/temporada-13-14/" replace />}
+        />
+        <Route
+          path="/any-2013/"
+          element={<Navigate to="/temporada-13-14/" replace />}
+        />
+        <Route
+          path="/copia-de-any-2017"
+          element={<Navigate to="/temporada-14-15/" replace />}
+        />
+        <Route
+          path="/copia-de-any-2017/"
+          element={<Navigate to="/temporada-14-15/" replace />}
+        />
+        <Route
+          path="/philippe-jaccottet"
+          element={<Navigate to="/philippe-jaccottet2/" replace />}
+        />
+        <Route
+          path="/philippe-jaccottet/"
+          element={<Navigate to="/philippe-jaccottet2/" replace />}
+        />
         <Route path="*" element={<DynamicSiteRoute />} />
       </Routes>
     </AnimatePresence>
